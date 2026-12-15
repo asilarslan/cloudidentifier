@@ -144,6 +144,13 @@ def device(src, alt, extra=""):
             '<span class="btn-side vd"></span><span class="btn-side pw"></span></div>')
 
 
+def short_name(h1):
+    """'Cumulonimbus clouds: ...' / '積乱雲（...）Cumulonimbus' -> short tile label."""
+    for sep in (":", "(", "（", " – "):
+        h1 = h1.split(sep)[0]
+    return h1.strip()[:24]
+
+
 def ucards(lang, keys):
     out = []
     for k in keys:
@@ -311,7 +318,7 @@ def build_home(lang, app):
     alts = {l: home_path(l) for l in LANGS}
     guides = [p for p in PAGES[lang] if p["kind"] == "k3"]
     tiles = "".join(f'<figure><img src="/assets/img/{thumb(k)}.webp" alt="{esc(pg(lang, k)["h1"])}" width="400" height="400">'
-                    f'<figcaption>{esc(pg(lang, k)["h1"].split(":")[0].split("(")[0].strip()[:22])}</figcaption></figure>'
+                    f'<figcaption>{esc(short_name(pg(lang, k)["h1"]))}</figcaption></figure>'
                     for k in ("cumulonimbus", "mammatus"))
     body = f"""{header(lang, alts)}
 <main>

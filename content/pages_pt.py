@@ -44,7 +44,7 @@ dict(key="cirrus", kind="k1", lang="pt", path="/pt/tipos-de-nuvens/cirrus/",
      related=["cirrostratus", "contrails", "clouds-and-weather-forecast"]),
 
 dict(key="cirrocumulus", kind="k1", lang="pt", path="/pt/tipos-de-nuvens/cirrocumulus/",
-     title="Nuvem cirrocumulus: céu encarneirado, significado e como identificar",
+     title="Nuvem cirrocumulus: céu de escamas, significado e identificação",
      desc="Cirrocumulus forma um céu de escamas com ondulações brancas minúsculas lá no alto. Como identificar, diferenciar do altocumulus e o que significa para o tempo.",
      h1="Nuvens cirrocumulus",
      intro="Cirrocumulus é uma camada alta e fina de nuvenzinhas brancas minúsculas, organizadas em ondulações ou grãos: o clássico céu de escamas de peixe. É um dos tipos menos comuns e raramente dura muito.",
@@ -122,7 +122,7 @@ dict(key="cirrostratus", kind="k1", lang="pt", path="/pt/tipos-de-nuvens/cirrost
 
 dict(key="altocumulus", kind="k1", lang="pt", path="/pt/tipos-de-nuvens/altocumulus/",
      title="Nuvem altocumulus: como identificar e o que significa",
-     desc="Altocumulus são nuvens médias em manchas de nuvenzinhas arredondadas, brancas e cinza. Aprenda a identificar o altocumulus, suas espécies e o que indica do tempo.",
+     desc="Altocumulus são nuvens médias em manchas de nuvenzinhas arredondadas, brancas e cinza. Aprenda a identificá-lo, suas espécies e o que indica sobre o tempo.",
      h1="Nuvens altocumulus",
      intro="Altocumulus é uma nuvem de nível médio formada por manchas arredondadas, rolos ou ondulações, brancas com sombreado cinza. É uma das nuvens mais comuns e mais fotogênicas, principalmente no nascer e no pôr do sol.",
      facts=[("Abreviatura", "Ac"), ("Altitude", "Média: cerca de 2–7 km (6.500–23.000 pés)"),
@@ -167,7 +167,7 @@ dict(key="altocumulus", kind="k1", lang="pt", path="/pt/tipos-de-nuvens/altocumu
 
 dict(key="altostratus", kind="k1", lang="pt", path="/pt/tipos-de-nuvens/altostratus/",
      title="Nuvem altostratus: céu cinza, sol apagado e chuva a caminho",
-     desc="Altostratus é uma lâmina cinza de nível médio que deixa o sol como se estivesse atrás de vidro fosco. Como identificar e por que muitas vezes vem antes da chuva.",
+     desc="Altostratus é uma lâmina cinza de nível médio que deixa o sol como se estivesse atrás de vidro fosco. Como identificar e por que costuma vir antes da chuva.",
      h1="Nuvens altostratus",
      intro="Altostratus é uma lâmina de nuvem cinza ou azulada que cobre boa parte do céu ou ele todo, e através dela o sol parece estar atrás de um vidro fosco. Geralmente é sinal de que um sistema meteorológico está chegando.",
      facts=[("Abreviatura", "As"), ("Altitude", "Média: base a cerca de 2–7 km (6.500–23.000 pés), muitas vezes com vários km de espessura"),
@@ -251,7 +251,7 @@ dict(key="nimbostratus", kind="k1", lang="pt", path="/pt/tipos-de-nuvens/nimbost
 
 dict(key="stratocumulus", kind="k1", lang="pt", path="/pt/tipos-de-nuvens/stratocumulus/",
      title="Nuvem stratocumulus: como identificar e o que significa",
-     desc="Stratocumulus é a nuvem mais comum da Terra: saliências e rolos baixos, cinza ou brancos, com espaços. Como identificar, diferenciar do altocumulus e o que indica.",
+     desc="Stratocumulus é a nuvem mais comum da Terra: rolos baixos, cinza ou brancos, com espaços. Como identificar, diferenciar do altocumulus e o que indica.",
      h1="Nuvens stratocumulus",
      intro="Stratocumulus é uma camada baixa de saliências, rolos ou manchas cinza e brancos, muitas vezes com céu azul entre eles. É o tipo de nuvem mais difundido da Terra, principalmente sobre os oceanos.",
      facts=[("Abreviatura", "Sc"), ("Altitude", "Baixa: base a cerca de 0,5–2 km (1.500–6.500 pés)"),
@@ -289,7 +289,7 @@ dict(key="stratocumulus", kind="k1", lang="pt", path="/pt/tipos-de-nuvens/strato
 
 dict(key="stratus", kind="k1", lang="pt", path="/pt/tipos-de-nuvens/stratus/",
      title="Nuvem stratus: camada cinza baixa, garoa e neblina",
-     desc="Stratus é uma camada de nuvem cinza, baixa e uniforme, que pode esconder topos de morros e trazer garoa. Como identificar, a relação com a neblina e o que significa.",
+     desc="Stratus é uma camada de nuvem cinza, baixa e uniforme, que esconde topos de morros e traz garoa. Como identificar, a relação com a neblina e o que significa.",
      h1="Nuvens stratus",
      intro="Stratus é uma camada de nuvem plana, cinza e sem detalhes, perto do chão: a nuvem que esconde topos de morros e prédios altos numa manhã nublada. O nevoeiro é simplesmente um stratus que toca o solo.",
      facts=[("Abreviatura", "St"), ("Altitude", "Baixa: base desde perto da superfície até cerca de 0,5 km (1.500 pés)"),
@@ -423,7 +423,7 @@ dict(key="cumulonimbus", kind="k1", lang="pt", path="/pt/tipos-de-nuvens/cumulon
 PAGES += [
 dict(key="mammatus", kind="k2", lang="pt", path="/pt/nuvens-especiais/mammatus/",
      title="Nuvens mammatus: significado, formação e se são perigosas",
-     desc="Nuvens mammatus são bolsas arredondadas penduradas sob uma nuvem, muitas vezes a bigorna de uma tempestade. O que significam, como se formam e se indicam perigo.",
+     desc="Nuvens mammatus são bolsas arredondadas sob uma nuvem, muitas vezes a bigorna de uma tempestade. O que significam, como se formam e se indicam perigo.",
      h1="Nuvens mammatus",
      intro="Mammatus são bolsas arredondadas que pendem da parte de baixo de uma nuvem, como uma caixa de ovos virada. Parecem ameaçadoras e muitas vezes aparecem perto de tempestades, mas em si não são perigosas.",
      facts=[("Nome oficial", "Mamma (uma característica suplementar)"), ("Aparece em", "Principalmente bigornas de cumulonimbus; também altocumulus, altostratus, cirrus, stratocumulus"),
@@ -458,7 +458,7 @@ dict(key="mammatus", kind="k2", lang="pt", path="/pt/nuvens-especiais/mammatus/"
 
 dict(key="lenticular", kind="k2", lang="pt", path="/pt/nuvens-especiais/nuvens-lenticulares/",
      title="Nuvens lenticulares: o que significam e como se formam",
-     desc="Nuvens lenticulares são nuvens lisas em forma de lente ou disco voador, perto de montanhas. O que significam, como as ondas de montanha as formam e por que não se movem.",
+     desc="Nuvens lenticulares são lisas, em forma de lente ou disco voador, junto a serras. O que significam, como as ondas de montanha as formam e por que não se movem.",
      h1="Nuvens lenticulares",
      intro="Nuvens lenticulares são nuvens lisas, em forma de lente ou de pires, que ficam quase paradas, muitas vezes perto de montanhas. Às vezes são confundidas com óvnis e revelam ondas invisíveis no vento.",
      facts=[("Nome oficial", "Espécie lenticularis (Altocumulus, Cirrocumulus, Stratocumulus)"), ("Altitude", "Principalmente nível médio; também baixa ou alta"),
@@ -501,7 +501,7 @@ dict(key="lenticular", kind="k2", lang="pt", path="/pt/nuvens-especiais/nuvens-l
 
 dict(key="shelf-cloud", kind="k2", lang="pt", path="/pt/nuvens-especiais/nuvem-prateleira/",
      title="Nuvem prateleira: o que significa e o que fazer ao ver uma",
-     desc="A nuvem prateleira (arcus) é uma nuvem baixa em forma de cunha na dianteira de uma tempestade. O que significa, como difere da nuvem parede e dicas de segurança.",
+     desc="A nuvem prateleira (arcus) é uma nuvem baixa em cunha na dianteira de uma tempestade. O que significa, como difere da nuvem parede e dicas de segurança.",
      h1="Nuvem prateleira",
      intro="A nuvem prateleira é uma nuvem longa, baixa e em forma de cunha ao longo da borda dianteira de uma tempestade ou linha de instabilidade. Ela marca a frente de rajada, e ventos fortes e chuva pesada costumam vir em minutos.",
      facts=[("Nome oficial", "Arcus (uma característica suplementar)"), ("Aparece em", "Cumulonimbus, às vezes cumulus grandes"),
@@ -545,7 +545,7 @@ dict(key="shelf-cloud", kind="k2", lang="pt", path="/pt/nuvens-especiais/nuvem-p
 
 dict(key="contrails", kind="k2", lang="pt", path="/pt/nuvens-especiais/rastros-de-condensacao/",
      title="Rastros de condensação: por que aviões deixam rastros no céu",
-     desc="Rastros de condensação são nuvens em linha formadas pelo escape de aviões em ar frio e úmido. Por que uns somem e outros se espalham, e o que dizem sobre o tempo.",
+     desc="Rastros de condensação são nuvens em linha formadas por aviões em ar frio e úmido. Por que uns somem e outros se espalham, e o que dizem sobre o tempo.",
      h1="Rastros de condensação",
      intro="Rastros de condensação (contrails, em inglês) são nuvens em forma de linha que se formam atrás dos aviões. Se somem em segundos ou se espalham pelo céu, isso mostra quanta umidade há lá no alto.",
      facts=[("Nome oficial", "Cirrus homogenitus (nuvem induzida por aeronaves)"), ("Altitude", "Nível de cruzeiro, normalmente cerca de 8–12 km (26.000–40.000 pés)"),
@@ -623,4 +623,597 @@ dict(key="fog", kind="k2", lang="pt", path="/pt/nuvens-especiais/neblina-e-nevoe
           ("Por que o nevoeiro se forma à noite?", "Em noites limpas e calmas, o chão perde calor e esfria o ar logo acima. Quando o ar esfria até o ponto de orvalho, as gotículas se condensam e o nevoeiro se forma."),
           ("Quando a neblina da manhã dissipa?", "Geralmente até o fim da manhã, quando o sol esquenta o chão. No inverno, sob uma inversão forte, pode durar o dia todo.")],
      related=["stratus", "stratocumulus", "clouds-and-weather-forecast"]),
+]
+
+PAGES += [
+dict(key="noctilucent", kind="k2", lang="pt", path="/pt/nuvens-especiais/nuvens-noctilucentes/",
+     title="Nuvens noctilucentes: quando e onde ver as nuvens da noite",
+     desc="Nuvens noctilucentes são as nuvens mais altas da Terra e brilham em azul nas noites de verão. O que são, quando e onde vê-las e como fotografá-las.",
+     h1="Nuvens noctilucentes",
+     intro="As nuvens noctilucentes, ou nuvens que brilham à noite, são as nuvens mais altas da atmosfera terrestre, a cerca de 80 km. Elas brilham em azul-prateado no céu do crepúsculo em noites de verão, muito depois do pôr do sol.",
+     facts=[("Também chamadas", "Nuvens mesosféricas polares"), ("Altitude", "Cerca de 76–85 km, na mesosfera"),
+            ("Composição", "Cristais de gelo minúsculos"), ("Aparência", "Fios, faixas e ondas azul-elétrico ou prateados no crepúsculo"),
+            ("Época", "Aprox. fim de maio a início de agosto (norte); fim de nov. a fev. (sul)"), ("Latitude", "Principalmente cerca de 50–70°")],
+     body="""<h2>O que são nuvens noctilucentes</h2>
+<p>Todas as nuvens dos dez tipos principais se formam na troposfera, a camada mais baixa da atmosfera, abaixo de cerca de 12 a 18 km. As nuvens noctilucentes são diferentes: elas se formam na <b>mesosfera</b>, a cerca de 80 km do chão, perto da borda do espaço. São feitas de cristais de gelo extremamente pequenos que se formam sobre poeira, possivelmente incluindo restos de meteoros, na parte mais fria da atmosfera, onde as temperaturas de verão podem cair abaixo de cerca de −130 °C. Vistas do espaço, são chamadas de nuvens mesosféricas polares.</p>
+<h2>Por que brilham à noite</h2>
+<p>As nuvens noctilucentes são finas demais para serem vistas de dia. Depois do pôr do sol, quando o sol está cerca de 6 a 16 graus abaixo do horizonte, a baixa atmosfera já está na sombra, mas essas nuvens altíssimas ainda recebem luz do sol. Elas então brilham contra o céu mais escuro do crepúsculo. Por isso aparecem na parte norte do céu (hemisfério norte) ou sul (hemisfério sul), nas horas depois do pôr do sol ou antes do nascer.</p>
+<h2>Como reconhecer</h2>
+<ol class="checks">
+<li><b>Horário:</b> crepúsculo profundo, muitas vezes 1 a 2 horas depois do pôr do sol ou antes do nascer.</li>
+<li><b>Direção:</b> baixas sobre o horizonte voltado para o polo, onde o sol está abaixo do horizonte.</li>
+<li><b>Cor:</b> azul-elétrico, prateada ou branca, às vezes com bordas douradas perto do horizonte.</li>
+<li><b>Estrutura:</b> faixas finas, desenhos em espinha de peixe, ondulações e redemoinhos.</li>
+<li><b>Iluminação:</b> continuam brilhantes enquanto as nuvens mais baixas aparecem escuras, em silhueta.</li>
+</ol>
+<h2>Quando e onde ver</h2>
+<p>No hemisfério norte, a temporada vai mais ou menos do fim de maio ao início de agosto, com pico perto do solstício de verão. No hemisfério sul, vai mais ou menos do fim de novembro a fevereiro. As melhores latitudes ficam entre cerca de 50° e 70°: boa parte do Canadá, o norte dos Estados Unidos, o Reino Unido, a Escandinávia, o norte da Europa e a Rússia, e o extremo sul da América do Sul. Em alguns anos houve registros em latitudes mais baixas. Mais perto dos polos, o céu de verão é claro demais para que elas se destaquem. Na maior parte do Brasil, portanto, elas não costumam ser visíveis.</p>
+<h2>Elas afetam o tempo?</h2>
+<p>Não. As nuvens noctilucentes ficam muito acima do tempo e não dizem nada sobre chuva ou tempestades. Os cientistas as estudam porque são sensíveis à temperatura e ao vapor d’água na alta atmosfera. As observações sugerem que ficaram mais frequentes e mais brilhantes desde que foram descritas pela primeira vez, em 1885, o que pode estar ligado a mudanças na alta atmosfera, uma área de pesquisa ativa.</p>
+<h2>Fenômenos parecidos</h2>
+<ul>
+<li>O <b>cirrus no pôr do sol</b> fica iluminado só pouco depois do ocaso e logo fica cinza; as nuvens noctilucentes brilham bem mais tarde e são azuladas.</li>
+<li>A <b>aurora</b> é o próprio gás brilhando, geralmente em verde ou vermelho, e se move em cortinas; as nuvens noctilucentes são luz do sol refletida, com textura fina e fixa.</li>
+<li><b>Plumas de foguetes</b> também podem brilhar no crepúsculo, mas costumam durar pouco e muitas vezes têm forma de espiral.</li>
+</ul>
+<h2>Dicas de foto</h2>
+<p>Use tripé e exposições de alguns segundos; o modo noturno do celular costuma funcionar bem. Ajuste o foco no infinito, inclua um primeiro plano em silhueta e fotografe na direção do horizonte voltado para o polo. Se você fotografar um céu assim e não tiver certeza do que é, o Cloud Identifier ajuda a separar o cirrus alto do crepúsculo de outras nuvens e responde perguntas no chat.</p>""",
+     faq=[("Quando dá para ver nuvens noctilucentes?", "No hemisfério norte, mais ou menos do fim de maio ao início de agosto, e no hemisfério sul, mais ou menos do fim de novembro a fevereiro, no crepúsculo profundo depois do pôr do sol ou antes do nascer."),
+          ("Qual a altura das nuvens noctilucentes?", "Cerca de 76 a 85 km, na mesosfera, muito acima de qualquer nuvem comum."),
+          ("Por que as nuvens noctilucentes são azuis?", "Elas são iluminadas por luz do sol que atravessou a alta atmosfera, onde o ozônio absorve parte da luz vermelha, e os cristais de gelo minúsculos espalham a luz com eficiência.")],
+     related=["cirrus", "cloud-photography-tips", "cloud-altitude-levels"]),
+
+dict(key="kelvin-helmholtz", kind="k2", lang="pt", path="/pt/nuvens-especiais/kelvin-helmholtz/",
+     title="Nuvens Kelvin-Helmholtz: nuvens como ondas quebrando no mar",
+     desc="Nuvens Kelvin-Helmholtz parecem ondas do mar quebrando no céu. Como o cisalhamento do vento as cria, quão raras são, o que significam e como reconhecê-las.",
+     h1="Nuvens Kelvin-Helmholtz",
+     intro="As nuvens Kelvin-Helmholtz parecem uma fileira de ondas do mar quebrando, enroladas ao longo do topo de uma camada de nuvens. Duram pouco e mostram forte cisalhamento do vento entre duas camadas de ar.",
+     facts=[("Nome oficial", "Fluctus (uma característica suplementar)"), ("Aparece em", "Cirrus, altocumulus, stratocumulus, stratus, às vezes cumulus"),
+            ("Aparência", "Ondas ou cristas enroladas e regularmente espaçadas na borda de uma nuvem"),
+            ("Duração", "Geralmente só minutos"), ("Tempo", "Forte cisalhamento do vento; possível turbulência em altitude")],
+     body="""<h2>O que são nuvens Kelvin-Helmholtz</h2>
+<p>A OMM chama esse desenho de <b>fluctus</b>, uma característica suplementar incluída no Atlas Internacional de Nuvens de 2017. O nome homenageia Lord Kelvin e Hermann von Helmholtz, que estudaram a física da instabilidade por trás dele. Pode aparecer em vários tipos de nuvem, com mais frequência em cirrus, altocumulus e stratocumulus.</p>
+<h2>Como se formam</h2>
+<p>Quando duas camadas de ar se movem em velocidades ou direções diferentes, uma por cima da outra, o limite entre elas pode ficar instável. A camada de cima, mais rápida, arrasta o topo da camada de baixo, que se enrola numa série de ondas. É o mesmo processo que faz o vento ondular a água e as ondas se enrolarem. Se a camada de baixo tiver umidade suficiente para ter nuvem, as ondas ficam visíveis como vagas de Kelvin-Helmholtz. A instabilidade precisa de <b>forte cisalhamento vertical do vento</b> e de uma camada que não seja estável demais.</p>
+<h2>Como reconhecer</h2>
+<ul>
+<li>Uma fileira de <b>cristas regularmente espaçadas</b>, enroladas na mesma direção</li>
+<li>Parecem ondas quebrando vistas de lado, ou uma fileira de ganchos</li>
+<li>Geralmente no topo ou na borda de uma camada de nuvens</li>
+<li>Mudam e somem em minutos, então é preciso ser rápido</li>
+</ul>
+<h2>O que significam?</h2>
+<p>As nuvens Kelvin-Helmholtz mostram que há <b>forte cisalhamento do vento</b> naquele nível. Para aviões, isso pode significar turbulência, e o mesmo processo acontece em ar limpo, onde causa a turbulência de céu claro que os pilotos não conseguem ver. No chão, as nuvens em si são inofensivas e não são um sinal confiável de previsão. Aparecem com frequência em dias de vento, às vezes perto de frentes ou em regiões montanhosas.</p>
+<h2>Quão raras são?</h2>
+<p>A instabilidade é comum na atmosfera, mas só fica visível quando há a camada de nuvem certa exatamente no nível certo, e as ondas duram só alguns minutos. Por isso ondas Kelvin-Helmholtz bem definidas são consideradas incomuns e muito valorizadas por quem observa o céu. Versões menos perfeitas, algumas ondulações na borda de uma nuvem, aparecem com mais frequência para quem procura.</p>
+<h2>Onde ver</h2>
+<p>Procure em dias de vento quando houver uma camada de nuvem perto do nível em que o vento muda, por exemplo perto de frentes, sobre montanhas ou perto do topo de uma camada de névoa seca. Podem aparecer em qualquer estação e em qualquer lugar do mundo.</p>
+<h2>Nuvens parecidas</h2>
+<ul>
+<li>Nuvens <b>undulatus</b> mostram ondas ou ondulações paralelas, mas não se enrolam.</li>
+<li><b>Nuvens lenticulares</b> são lentes lisas que ficam num só lugar.</li>
+<li><b>Asperitas</b> é uma parte de baixo caótica e ondulada de uma camada de nuvens.</li>
+</ul>
+<h2>Dicas de foto</h2>
+<p>Deixe a câmera pronta em dias de vento com nuvens em camadas e faça uma sequência de fotos ou um vídeo curto assim que vir as cristas se formando. A luz lateral do sol baixo dá profundidade às ondas. Uma foto no Cloud Identifier diz a qual nuvem as ondas pertencem; você pode perguntar no chat o que significa fluctus.</p>""",
+     faq=[("O que causa as nuvens Kelvin-Helmholtz?", "Forte cisalhamento do vento: uma camada de ar mais rápida passando sobre outra mais lenta enrola o topo da camada de baixo, com nuvem, em ondas."),
+          ("Nuvens Kelvin-Helmholtz são perigosas?", "Não para quem está no chão. Elas indicam cisalhamento do vento e possível turbulência para aviões."),
+          ("Quanto tempo duram as ondas Kelvin-Helmholtz?", "Geralmente só alguns minutos, até se desfazerem ou se alisarem.")],
+     related=["lenticular", "asperitas", "altocumulus"]),
+
+dict(key="virga", kind="k2", lang="pt", path="/pt/nuvens-especiais/virga/",
+     title="Virga: a chuva que nunca chega ao chão",
+     desc="Virga é chuva ou neve que cai de uma nuvem e evapora antes de chegar ao chão. Como a virga se parece, por que acontece, o que significa e quais riscos traz.",
+     h1="Virga",
+     intro="Virga são riscos de chuva ou neve pendurados sob uma nuvem que evaporam antes de chegar ao chão. Parecem tentáculos de água-viva, cinza ou brancos, saindo da base da nuvem.",
+     facts=[("Nome oficial", "Virga (uma característica suplementar)"), ("Aparece em", "Altocumulus, altostratus, cirrocumulus, stratocumulus, cumulus, cumulonimbus, nimbostratus"),
+            ("Aparência", "Riscos ou cortinas pendendo da base, sumindo antes do chão"),
+            ("Comum em", "Climas secos, tardes quentes, à frente de frentes"), ("Tempo", "Ar seco sob a nuvem; possíveis rajadas de vento")],
+     body="""<h2>O que é virga</h2>
+<p>Virga (do latim “vara” ou “risco”) é uma <b>característica suplementar</b> na classificação da OMM: rastros de precipitação pendurados na base de uma nuvem que não chegam à superfície. A precipitação é real, mas o ar sob a nuvem é tão seco que as gotas ou os flocos de neve evaporam ou sublimam no caminho. Quando a precipitação chega ao chão, a característica passa a se chamar praecipitatio.</p>
+<h2>Como reconhecer</h2>
+<ol class="checks">
+<li><b>Riscos</b> pendurados na vertical ou inclinados a partir da base de uma nuvem.</li>
+<li><b>Pontas que somem:</b> os riscos afinam e desaparecem antes de chegar ao chão.</li>
+<li><b>Forma curva:</b> muitas vezes se curvam, porque o vento muda com a altura e as partículas caem em velocidades diferentes.</li>
+<li><b>Textura:</b> a virga de chuva parece cinza e lisa; a de neve costuma ser mais branca e mais fibrosa.</li>
+</ol>
+<p>Os rastros de queda pendurados em cirrus ou cirrocumulus são virga de gelo, caindo de nuvens altas. Um “buraco de queda” (fallstreak hole) é um vão numa camada de nuvem super-resfriada onde o gelo se formou e caiu, muitas vezes provocado por um avião.</p>
+<h2>Por que a virga acontece</h2>
+<p>A virga é comum onde o ar entre a base da nuvem e o chão é quente e seco: em desertos e regiões semiáridas, em tardes quentes de verão com bases de nuvem altas e à frente de frentes quentes, quando a primeira precipitação cai num ar que ainda não ficou úmido. Ao evaporar, a chuva que cai umedece o ar de baixo, então a virga muitas vezes é a primeira fase de uma chuva que acaba chegando ao chão.</p>
+<h2>O que a virga significa</h2>
+<p>A virga significa que o ar sob a nuvem está seco. Também pode significar:</p>
+<ul>
+<li><b>Rajadas de vento:</b> a evaporação esfria o ar, que pode então descer rápido. Sob virga de nuvens convectivas, isso pode criar correntes descendentes fortes e rajadas súbitas, chamadas microexplosões secas, um perigo conhecido para a aviação.</li>
+<li><b>Chuva em breve:</b> se a virga vai descendo com o tempo, a chuva pode começar a chegar ao chão à medida que o ar de baixo fica úmido.</li>
+<li><b>Risco de incêndio:</b> em regiões secas, tempestades com virga podem produzir raios e rajadas com pouca chuva, o que pode iniciar e espalhar incêndios florestais.</li>
+</ul>
+<p>Se vir virga sob nuvens altas em torre, fique atento a mudanças súbitas no vento e siga os avisos oficiais.</p>
+<h2>Quando e onde ver</h2>
+<p>A virga é vista no mundo todo, mas é mais frequente em desertos, planaltos altos e interiores secos, e em tardes quentes de verão com bases de nuvem altas. Em climas mais frios, muitas vezes cai de altocumulus e altostratus à frente de uma frente que se aproxima.</p>
+<h2>Fenômenos parecidos</h2>
+<ul>
+<li><b>Cortinas de chuva</b> (praecipitatio) chegam ao chão; muitas vezes dá para vê-las escurecendo a paisagem.</li>
+<li><b>Mammatus</b> são bolsas arredondadas, não riscos.</li>
+<li><b>Nuvens funil</b> são cones afunilados que giram, não cortinas suaves. Na dúvida, procure abrigo.</li>
+</ul>
+<h2>Dicas de foto</h2>
+<p>A virga fica mais visível iluminada de lado ou por trás, principalmente no pôr do sol, quando os riscos brilham em laranja. Uma teleobjetiva isola os rastros contra o céu. O Cloud Identifier diz de qual nuvem a virga está caindo.</p>""",
+     faq=[("O que é virga?", "Chuva ou neve que cai de uma nuvem mas evapora antes de chegar ao chão, visível como riscos pendurados sob a nuvem."),
+          ("Virga significa que vai chover?", "Não necessariamente. Ela mostra ar seco sob a nuvem. Se os riscos forem descendo com o tempo, a chuva pode começar a chegar ao chão."),
+          ("Virga é perigosa?", "Pode ser. A chuva que evapora esfria o ar e pode criar correntes descendentes fortes e rajadas súbitas, principalmente sob nuvens convectivas.")],
+     related=["altocumulus", "rain-clouds", "mammatus"]),
+
+dict(key="pileus", kind="k2", lang="pt", path="/pt/nuvens-especiais/pileus/",
+     title="Nuvem pileus: o capuz no topo de um cumulus em crescimento",
+     desc="O pileus é um capuz liso sobre um cumulus ou cumulonimbus em crescimento. Como se forma, o que significa para tempestades e como diferenciá-lo da lenticular.",
+     h1="Nuvem pileus",
+     intro="O pileus é um pequeno capuz liso que se forma logo acima do topo de um cumulus ou cumulonimbus que sobe rápido. É sinal de uma corrente ascendente poderosa e muitas vezes dura só alguns minutos.",
+     facts=[("Nome oficial", "Pileus (uma nuvem acessória)"), ("Aparece em", "Cumulus (principalmente congestus) e cumulonimbus"),
+            ("Aparência", "Capuz liso e fino sobre o topo de uma nuvem"), ("Duração", "Minutos; a nuvem em crescimento muitas vezes o atravessa"),
+            ("Tempo", "Forte crescimento vertical; pancadas ou trovoadas possíveis")],
+     body="""<h2>O que é o pileus</h2>
+<p>Pileus (latim para “gorro de feltro”) é uma <b>nuvem acessória</b> na classificação da OMM: uma pequena nuvem que se forma ligada a uma nuvem “mãe” maior. Aparece como um capuz fino e liso acima do topo de um cumulus ou cumulonimbus, ou encostado nele, e às vezes é chamado de cachecol ou nuvem capuz.</p>
+<h2>Como se forma</h2>
+<p>O pileus se forma quando uma torre de cumulus cresce muito depressa. A nuvem que sobe empurra para cima também o ar que está acima dela. Se essa camada de cima for úmida e estiver perto da saturação, a subida a esfria o bastante para condensar numa nuvem fina e lisa, estendida sobre a cúpula de baixo. Muitas vezes o cumulus continua subindo e <b>atravessa</b> o pileus, que então parece uma gola ou uma saia em volta da torre. Várias camadas de pileus podem ficar empilhadas umas sobre as outras.</p>
+<h2>Como reconhecer</h2>
+<ul>
+<li>Liso e sedoso, ao contrário da textura irregular de couve-flor do cumulus embaixo</li>
+<li>Fino, muitas vezes branco ou iridescente, com cores pastel</li>
+<li>Fica bem em cima ou logo acima do topo de uma nuvem em crescimento</li>
+<li>Muda rápido: observe por alguns minutos e ele pode ser engolido</li>
+</ul>
+<h2>O que o pileus significa</h2>
+<p>O pileus mostra que um cumulus está crescendo com <b>força</b> e que há ar úmido acima dele. É sinal de atmosfera instável. A nuvem embaixo muitas vezes é um cumulus congestus a caminho de virar cumulonimbus, então pancadas, trovões e raios podem vir em mais ou menos uma hora. Se você estiver ao ar livre e as nuvens continuarem crescendo, planeje onde vai se abrigar e entre em um lugar fechado se ouvir trovão.</p>
+<h2>Pileus x lenticular</h2>
+<div class="table-scroll"><table>
+<tr><th></th><th>Pileus</th><th>Lenticular</th></tr>
+<tr><td>Causa</td><td>Corrente ascendente de um cumulus em crescimento</td><td>Vento passando sobre o relevo (ondas de montanha)</td></tr>
+<tr><td>Localização</td><td>No topo de uma nuvem convectiva</td><td>Sobre montanhas ou a sotavento delas</td></tr>
+<tr><td>Duração</td><td>Minutos</td><td>Pode durar horas</td></tr>
+</table></div>
+<p>Uma nuvem capuz assentada no cume de uma montanha é outro fenômeno, ligado ao relevo, e não a um cumulus em crescimento. Capuzes parecidos também se formam sobre colunas de erupções vulcânicas e grandes plumas de incêndio (pirocumulus).</p>
+<h2>Quando e onde ver</h2>
+<p>O pileus é mais comum em dias quentes e úmidos de primavera e verão, quando o cumulus cresce rápido. Também é frequente nos trópicos.</p>
+<h2>Outras características relacionadas</h2>
+<p><b>Velum</b> é um véu fino e largo para dentro do qual um cumulus cresce, e dura mais que um pileus. <b>Pannus</b> são farrapos irregulares sob a base de uma nuvem. Junto com o pileus, são as nuvens acessórias do Atlas Internacional de Nuvens.</p>
+<h2>Dicas de foto</h2>
+<p>O pileus é passageiro, então, quando vir torres de cumulus crescendo rápido numa tarde de verão, fique de olho nos topos. Uma lente com zoom e um time-lapse ou uma sequência de fotos registram o capuz se formando e sendo atravessado. A iridescência é comum, então fotografe mesmo quando o capuz estiver perto do sol, sem olhar diretamente para ele. O Cloud Identifier pode confirmar a nuvem embaixo, e você pode perguntar sobre o capuz no chat.</p>""",
+     faq=[("O que significa uma nuvem pileus?", "Significa que o cumulus embaixo dela está crescendo rápido numa atmosfera instável. Pancadas ou trovoadas podem vir em seguida."),
+          ("Quanto tempo dura uma nuvem pileus?", "Geralmente só alguns minutos, até a nuvem em crescimento atravessá-la ou ela evaporar."),
+          ("Por que as nuvens pileus muitas vezes são coloridas?", "São finas e feitas de gotículas pequenas e uniformes que difratam a luz do sol, produzindo cores pastel iridescentes.")],
+     related=["cumulus", "cumulonimbus", "lenticular"]),
+
+dict(key="asperitas", kind="k2", lang="pt", path="/pt/nuvens-especiais/asperitas/",
+     title="Nuvens asperitas: a nuvem ondulada com cara de tempestade",
+     desc="Asperitas tem uma base ondulada e dramática, como um mar agitado visto de baixo. O que é, como entrou no Atlas Internacional de Nuvens e o que significa.",
+     h1="Nuvens asperitas",
+     intro="Asperitas é uma característica de nuvem dramática, com a parte de baixo ondulada e caótica, parecida com um mar agitado visto de baixo. Foi reconhecida oficialmente no Atlas Internacional de Nuvens da OMM em 2017.",
+     facts=[("Nome oficial", "Asperitas (uma característica suplementar)"), ("Aparece em", "Principalmente stratocumulus e altocumulus"),
+            ("Aparência", "Ondulações caóticas na base da nuvem"), ("Incluída no atlas", "Edição de 2017 do Atlas Internacional de Nuvens"),
+            ("Tempo", "Muitas vezes perto de tempo convectivo; em geral não traz tempo severo por si só")],
+     body="""<h2>O que é asperitas</h2>
+<p>Asperitas (latim para “aspereza”) é uma <b>característica suplementar</b> vista na base de uma camada de nuvens, principalmente stratocumulus e altocumulus. A parte de baixo tem <b>estruturas em forma de onda</b> bem definidas, mais caóticas e menos regulares que as ondas paralelas da variedade undulatus. Vista de baixo, pode parecer a superfície de um mar agitado vista de dentro d’água.</p>
+<h2>Como entrou no Atlas de Nuvens</h2>
+<p>A asperitas é um caso raro de característica de nuvem proposta por observadores amadores do céu. Fotos compartilhadas por membros da Cloud Appreciation Society de muitos países levaram a uma proposta, publicada primeiro com o nome “undulatus asperatus”. Depois de uma análise, a Organização Meteorológica Mundial a incluiu como a característica suplementar asperitas na edição de 2017 do Atlas Internacional de Nuvens, a primeira nova classificação de nuvem em décadas.</p>
+<h2>Como reconhecer</h2>
+<ul>
+<li>Uma <b>base de nuvem áspera e ondulada</b>, com depressões e elevações em várias direções</li>
+<li>Contraste forte e sombras escuras, por isso muitas vezes parece tempestuosa</li>
+<li>Geralmente uma camada contínua, não bolsas arredondadas separadas</li>
+<li>Mais visível com luz lateral do sol baixo</li>
+</ul>
+<h2>Como se forma</h2>
+<p>A física da asperitas ainda está sendo estudada. As principais hipóteses envolvem ondas na base de uma camada de nuvens, talvez criadas por cisalhamento do vento, por ondas de gravidade ou por ar mais frio descendo da nuvem, de forma parecida com as mammatus. Muitas vezes é vista perto de tempo convectivo, por exemplo depois que trovoadas da manhã se desfizeram.</p>
+<h2>O que significa</h2>
+<p>A asperitas parece ameaçadora, mas em geral não traz tempo severo por si só. Sua presença sugere uma atmosfera turbulenta, possivelmente instável, às vezes perto de atividade convectiva. Se houver outros sinais de tempestade, como nuvens em torre, trovão, rajadas de vento ou nuvem prateleira, trate como tempestade e siga os avisos oficiais. Caso contrário, aproveite a vista.</p>
+<h2>Fenômenos parecidos</h2>
+<div class="table-scroll"><table>
+<tr><th>Característica</th><th>Como se diferencia</th></tr>
+<tr><td>Mammatus</td><td>Bolsas arredondadas separadas penduradas, não ondas contínuas</td></tr>
+<tr><td>Undulatus</td><td>Ondas ou ondulações regulares e paralelas</td></tr>
+<tr><td>Kelvin-Helmholtz (fluctus)</td><td>Ondas enroladas, quebrando, ao longo da borda de uma nuvem</td></tr>
+</table></div>
+<h2>Asperitas e segurança</h2>
+<p>Como a asperitas muitas vezes aparece perto de tempestades que estão se desfazendo ou se formando, observe o céu como um todo. Se a base da nuvem estiver baixando, der para ouvir trovão ou o vento soprar em rajadas de repente, entre em um lugar fechado. Se o ar estiver calmo e o resto do céu tranquilo, geralmente é só uma camada de nuvens espetacular, mas confira a previsão oficial se for ficar muito tempo ao ar livre.</p>
+<h2>Onde e quando ver</h2>
+<p>A asperitas já foi fotografada em todos os continentes. É incomum e, como costuma ser vista sobre terrenos planos com céu amplo, planícies e campo aberto são bons lugares para procurar, principalmente em dias instáveis de verão.</p>
+<h2>Dicas de foto</h2>
+<p>Uma grande-angular apontada direto para cima mostra melhor a estrutura. Exponha para as nuvens e pense em converter para preto e branco para realçar a textura. Se registrar algo que pareça asperitas, o Cloud Identifier diz a qual camada de nuvem pertence, e você pode fazer perguntas sobre a característica no chat.</p>""",
+     faq=[("O que significa uma nuvem asperitas?", "Mostra uma camada de nuvem turbulenta, muitas vezes perto de tempo convectivo. Sozinha, em geral não traz tempo severo, embora pareça tempestuosa."),
+          ("Quando a asperitas foi reconhecida?", "Foi incluída no Atlas Internacional de Nuvens da OMM como característica suplementar em 2017, depois de uma proposta impulsionada por fotos de observadores amadores."),
+          ("Qual a diferença entre asperitas e mammatus?", "Mammatus são bolsas arredondadas separadas penduradas numa nuvem, enquanto asperitas é uma base de nuvem contínua, ondulada e caótica.")],
+     related=["mammatus", "kelvin-helmholtz", "stratocumulus"]),
+]
+
+# ---------------------------------------------------------------- k3: guias
+PAGES += [
+dict(key="how-to-identify-clouds", kind="k3", lang="pt", path="/pt/guias/como-identificar-nuvens/",
+     title="Como identificar nuvens: um método simples passo a passo",
+     desc="Como identificar nuvens em quatro passos: altura, forma, espessura e precipitação. Método simples para nomear os 10 tipos de nuvens, com testes e erros comuns.",
+     h1="Como identificar nuvens",
+     intro="Identificar nuvens é mais fácil do que parece quando você sabe quais pistas importam. Este método passo a passo ajuda a dar nome a qualquer um dos dez principais tipos de nuvem em menos de um minuto.",
+     facts=[],
+     body="""<h2>As quatro perguntas</h2>
+<p>Todo nome de nuvem do Atlas Internacional de Nuvens da OMM descreve duas coisas: <b>a altura</b> da nuvem e <b>a forma</b> que ela tem. Acrescente a espessura e se algo está caindo dela, e você consegue identificar quase qualquer nuvem.</p>
+<ol class="checks">
+<li><b>Qual a altura?</b> Alta (cirro-), média (alto-) ou baixa.</li>
+<li><b>Qual a forma?</b> Montes (cumulus), lâminas (stratus) ou fios (cirrus).</li>
+<li><b>Qual a espessura?</b> O sol brilha através dela, fica apagado ou some?</li>
+<li><b>Está caindo alguma coisa?</b> Nada, garoa, chuva contínua ou pancadas fortes.</li>
+</ol>
+<h2>Passo 1: avalie a altura</h2>
+<p>A altura é a pista mais difícil de avaliar a olho. Use estas dicas:</p>
+<ul>
+<li><b>Nuvens altas</b> (cerca de 5–13 km em latitudes médias) são finas, brancas e feitas de gelo. Parecem fibrosas ou sedosas, nunca cinza-escuras.</li>
+<li><b>Nuvens médias</b> (cerca de 2–7 km) são cinza ou brancas e parecem mais distantes que os topos dos morros.</li>
+<li><b>Nuvens baixas</b> (abaixo de cerca de 2 km) parecem perto, podem esconder topos de morros ou prédios altos e muitas vezes se movem rápido.</li>
+</ul>
+<p>O <b>teste do braço esticado</b> ajuda com nuvens em manchas: estique o braço e compare uma nuvenzinha com seus dedos. Menor que o dedo mindinho geralmente é cirrocumulus (alta), de um a três dedos é altocumulus (média) e maior que isso é stratocumulus (baixa).</p>
+<h2>Passo 2: observe a forma</h2>
+<div class="table-scroll"><table>
+<tr><th></th><th>Montes</th><th>Lâminas</th><th>Fios/manchas</th></tr>
+<tr><td>Alta</td><td>Cirrocumulus (grãos minúsculos)</td><td>Cirrostratus</td><td>Cirrus</td></tr>
+<tr><td>Média</td><td>Altocumulus</td><td>Altostratus</td><td></td></tr>
+<tr><td>Baixa</td><td>Stratocumulus</td><td>Stratus, nimbostratus</td><td></td></tr>
+<tr><td>Vertical</td><td>Cumulus, cumulonimbus</td><td></td><td></td></tr>
+</table></div>
+<h2>Passo 3: olhe o sol</h2>
+<ul>
+<li>Sol nítido, sombras visíveis, talvez um halo: <b>cirrostratus</b>.</li>
+<li>Sol borrado, como atrás de vidro fosco: <b>altostratus</b>.</li>
+<li>Sol totalmente escondido, céu cinza-escuro: <b>nimbostratus</b> ou stratus espesso.</li>
+</ul>
+<h2>Passo 4: repare na precipitação</h2>
+<ul>
+<li>Garoa: <b>stratus</b>.</li>
+<li>Chuva ou neve contínua por horas: <b>nimbostratus</b>.</li>
+<li>Pancadas fortes e curtas, granizo, trovão: <b>cumulonimbus</b>.</li>
+<li>Riscos que somem antes do chão: <b>virga</b> de uma nuvem média ou alta.</li>
+</ul>
+<h2>Erros comuns</h2>
+<ul>
+<li><b>Chamar toda nuvem fofa de cumulus.</b> Se as saliências estão unidas numa camada, provavelmente é stratocumulus ou altocumulus.</li>
+<li><b>Confundir rastros de avião com cirrus.</b> Rastros de condensação são retos e seguem rotas aéreas.</li>
+<li><b>Ignorar a mudança.</b> As nuvens evoluem. Olhe de novo depois de 15 minutos: um cumulus pode ter virado um congestus em torre.</li>
+<li><b>Usar uma só pista.</b> Combine altura, forma e espessura para ter uma resposta confiável.</li>
+</ul>
+<h2>Aprenda um nível de cada vez</h2>
+<p>Uma boa forma de praticar é começar pelas três nuvens altas, as mais fáceis de reconhecer porque são finas, brancas e de gelo. Depois acrescente as nuvens médias e, por fim, as baixas. Em poucas semanas olhando para o céu com regularidade, a maioria dos céus fica fácil de ler.</p>
+<h2>Use as ferramentas</h2>
+<p>Experimente o identificador de nuvens, um quiz rápido de cinco perguntas, ou tire uma foto com o Cloud Identifier: o app diz o tipo de nuvem e explica o tempo que ela sugere, sua altitude e suas características, e você pode fazer perguntas no chat. Praticar com os dois é o jeito mais rápido de treinar o olhar.</p>""",
+     faq=[("Qual o jeito mais fácil de identificar nuvens?", "Faça quatro perguntas: qual a altura, qual a forma (montes, lâminas ou fios), dá para ver o sol através dela e está caindo alguma coisa dela."),
+          ("Como saber a altura de uma nuvem?", "Use a textura e o tamanho. Nuvens altas são finas, brancas e fibrosas. Para nuvens em manchas, compare um elemento com seus dedos com o braço esticado: elementos menores geralmente estão mais alto."),
+          ("Um app consegue identificar nuvens por foto?", "Sim. O Cloud Identifier diz o tipo de nuvem a partir de uma foto e explica o tempo, a altitude e as características. Combine com a sua própria observação para ter o melhor resultado.")],
+     related=["cloud-types-chart", "cumulus", "cloud-altitude-levels"]),
+
+dict(key="cloud-types-chart", kind="k3", lang="pt", path="/pt/guias/tabela-tipos-de-nuvens/",
+     title="Tabela dos tipos de nuvens: as 10 por altura, forma e tempo",
+     desc="Tabela dos tipos de nuvens com os 10 gêneros: altitude, abreviatura, aparência, chuva e o tempo que cada um sugere, além das raízes latinas por trás dos nomes.",
+     h1="Tabela dos tipos de nuvens",
+     intro="Esta tabela coloca lado a lado os dez principais tipos de nuvem: a que altura se formam, como são e que tempo costumam trazer. Use como referência rápida quando olhar para o céu.",
+     facts=[],
+     body="""<h2>Os dez gêneros de nuvens</h2>
+<p>O Atlas Internacional de Nuvens da Organização Meteorológica Mundial agrupa as nuvens em dez gêneros. As altitudes abaixo são típicas de latitudes médias; nos trópicos as nuvens se formam mais alto e perto dos polos, mais baixo.</p>
+<div class="table-scroll"><table>
+<tr><th>Nuvem</th><th>Abrev.</th><th>Nível</th><th>Base típica</th><th>Aparência</th><th>Precipitação</th></tr>
+<tr><td>Cirrus</td><td>Ci</td><td>Alto</td><td>5–13 km</td><td>Fios brancos fibrosos, ganchos</td><td>Nenhuma no chão</td></tr>
+<tr><td>Cirrocumulus</td><td>Cc</td><td>Alto</td><td>5–12 km</td><td>Grãos ou ondulações brancas minúsculas</td><td>Nenhuma</td></tr>
+<tr><td>Cirrostratus</td><td>Cs</td><td>Alto</td><td>5–12 km</td><td>Véu fino e leitoso, halo</td><td>Nenhuma</td></tr>
+<tr><td>Altocumulus</td><td>Ac</td><td>Médio</td><td>2–7 km</td><td>Manchas arredondadas branco-cinza, rolos</td><td>Rara; virga</td></tr>
+<tr><td>Altostratus</td><td>As</td><td>Médio</td><td>2–7 km</td><td>Lâmina cinza, sol apagado</td><td>Chuva ou neve fraca</td></tr>
+<tr><td>Nimbostratus</td><td>Ns</td><td>Médio/baixo</td><td>Geralmente abaixo de 2 km</td><td>Camada espessa cinza-escura</td><td>Chuva ou neve contínua</td></tr>
+<tr><td>Stratocumulus</td><td>Sc</td><td>Baixo</td><td>0,5–2 km</td><td>Saliências ou rolos cinza-claros numa camada</td><td>Às vezes garoa ou chuva fraca</td></tr>
+<tr><td>Stratus</td><td>St</td><td>Baixo</td><td>Superfície–0,5 km</td><td>Camada cinza plana, esconde topos de morros</td><td>Garoa</td></tr>
+<tr><td>Cumulus</td><td>Cu</td><td>Base baixa, cresce para cima</td><td>0,5–2 km</td><td>Montes fofos de base plana</td><td>De nenhuma a pancadas</td></tr>
+<tr><td>Cumulonimbus</td><td>Cb</td><td>Base baixa, muito alto</td><td>0,5–2 km</td><td>Torre enorme, topo em bigorna</td><td>Pancadas fortes, granizo, trovão</td></tr>
+</table></div>
+<h2>O que cada nuvem sugere</h2>
+<div class="table-scroll"><table>
+<tr><th>Nuvem</th><th>Pista sobre o tempo</th></tr>
+<tr><td>Cirrus espalhados</td><td>Tempo bom agora; observe se engrossam</td></tr>
+<tr><td>Cirrostratus com halo</td><td>Possível frente quente em cerca de um dia</td></tr>
+<tr><td>Altostratus</td><td>Chuva ou neve muitas vezes em poucas horas</td></tr>
+<tr><td>Nimbostratus</td><td>Precipitação contínua por horas</td></tr>
+<tr><td>Altocumulus castellanus (de manhã)</td><td>Possíveis trovoadas mais tarde</td></tr>
+<tr><td>Cumulus pequenos</td><td>Tempo bom</td></tr>
+<tr><td>Cumulus em torre</td><td>Pancadas possíveis</td></tr>
+<tr><td>Cumulonimbus</td><td>Tempestade: procure abrigo</td></tr>
+<tr><td>Stratus, stratocumulus</td><td>Cinzento, quase sempre seco ou com garoa</td></tr>
+</table></div>
+<p>São padrões gerais, não previsões. A geografia local e a estação fazem diferença, e o serviço meteorológico do seu país tem o quadro completo.</p>
+<h2>O latim por trás dos nomes</h2>
+<ul>
+<li><b>Cirrus</b>: cacho ou mecha de cabelo (nuvem alta, fibrosa, de gelo)</li>
+<li><b>Cumulus</b>: monte ou pilha</li>
+<li><b>Stratus</b>: camada ou achatado</li>
+<li><b>Nimbus</b>: nuvem de chuva</li>
+<li><b>Alto</b>: de <i>altum</i>, alto; usado para o nível médio</li>
+</ul>
+<p>Combinados, os nomes descrevem a nuvem: nimbostratus é uma camada de chuva, stratocumulus uma camada de montes, cirrostratus uma lâmina alta.</p>
+<h2>Além dos dez tipos</h2>
+<p>Cada gênero pode ser detalhado com <b>espécies</b> (forma, como lenticularis ou castellanus), <b>variedades</b> (arranjo e transparência, como undulatus ou translucidus) e <b>características suplementares</b> e <b>nuvens acessórias</b> (como mamma, virga, arcus e pileus). Nuvens especiais como mammatus, nuvens lenticulares e nuvens prateleira são descritas assim.</p>
+<h2>Nuvens que viram outras</h2>
+<p>As nuvens muitas vezes se transformam em outros tipos, e a classificação tem um jeito de dizer isso: um sufixo de “nuvem mãe”. Por exemplo, o stratocumulus que se forma a partir de cumulus que se espalham se chama stratocumulus cumulogenitus, e o cirrus que se forma da bigorna de um cumulonimbus é cirrus cumulonimbogenitus.</p>
+<h2>Use a tabela ao ar livre</h2>
+<p>Comece pelo nível, depois a forma e depois olhe o sol. Se duas linhas parecerem servir, veja as fotos no guia de cada nuvem. Ou tire uma foto com o Cloud Identifier, que responde com o tipo de nuvem, o tempo que ela sugere, sua altitude e uma descrição.</p>""",
+     faq=[("Quantos tipos de nuvens existem?", "São dez tipos principais (gêneros) na classificação da OMM, divididos em espécies, variedades e características, o que gera muitas combinações com nome."),
+          ("Quais nuvens trazem chuva?", "Principalmente o nimbostratus (chuva ou neve contínua) e o cumulonimbus (pancadas fortes e trovoadas). Altostratus, stratocumulus, stratus e cumulus congestus podem dar precipitação mais fraca."),
+          ("Quais são as nuvens mais altas?", "Cirrus, cirrocumulus e cirrostratus são as nuvens altas. O topo do cumulonimbus pode chegar ainda mais alto, e as nuvens noctilucentes se formam muito acima de todas elas, a cerca de 80 km.")],
+     related=["how-to-identify-clouds", "cloud-altitude-levels", "cirrus"]),
+
+dict(key="clouds-and-weather-forecast", kind="k3", lang="pt", path="/pt/guias/nuvens-e-previsao-do-tempo/",
+     title="Como prever o tempo pelas nuvens: o que as nuvens dizem",
+     desc="Como ler o tempo nas nuvens: a sequência da frente quente, sinais de trovoadas, nuvens de tempo bom e velhos ditados, além dos limites de ler o céu.",
+     h1="Como ler o tempo nas nuvens",
+     intro="Muito antes dos satélites meteorológicos, as pessoas liam o céu para adivinhar o que as próximas horas trariam. As nuvens ainda dão pistas úteis hoje, desde que você as trate como pistas, e não como previsão.",
+     facts=[],
+     body="""<h2>Observe a tendência, não uma nuvem só</h2>
+<p>Uma nuvem sozinha diz pouco. O que ajuda é <b>como o céu muda</b> ao longo de uma ou várias horas: as nuvens estão engrossando e baixando, ou afinando e subindo? Os cumulus estão crescendo ou continuam achatados? Olhe o céu de manhã, ao meio-dia e à tarde, e compare.</p>
+<h2>A sequência da frente quente</h2>
+<p>Em latitudes médias, muitos períodos de chuva chegam com uma frente quente, e a sequência de nuvens à frente dela é um dos sinais mais confiáveis do céu:</p>
+<ol>
+<li>O <b>cirrus</b> se espalha num céu azul, muitas vezes 12 a 24 horas antes.</li>
+<li>Ele engrossa e vira <b>cirrostratus</b>, um véu leitoso, muitas vezes com halo em volta do sol ou da lua.</li>
+<li>O véu engrossa e vira um <b>altostratus</b> cinza; o sol parece estar atrás de vidro fosco.</li>
+<li>Chega o <b>nimbostratus</b> baixo e escuro, com chuva ou neve contínua que pode durar horas.</li>
+</ol>
+<p>Durante essa sequência, o vento muitas vezes gira e a pressão cai. Nem todo halo termina em chuva; às vezes a nuvem afina de novo.</p>
+<h2>Sinais de pancadas e trovoadas</h2>
+<ul>
+<li><b>Altocumulus castellanus ou floccus</b> numa manhã quente e úmida: o ar em altitude está instável e trovoadas podem se formar à tarde.</li>
+<li><b>Cumulus ficando mais altos que largos</b> antes do meio-dia, com topos duros de couve-flor: pancadas são possíveis.</li>
+<li><b>Topos ficando fibrosos ou se espalhando em bigorna</b>: a nuvem agora é um cumulonimbus. Trovões, raios, chuva forte ou granizo podem vir.</li>
+<li><b>Uma nuvem prateleira</b> se aproximando: rajadas fortes e chuva forte em minutos. Entre em um lugar fechado.</li>
+</ul>
+<h2>Sinais de tempo estável</h2>
+<ul>
+<li><b>Cumulus humilis</b> pequenos e achatados que aparecem no fim da manhã e se desfazem à noitinha.</li>
+<li><b>Nevoeiro</b> ou stratus da manhã nos vales que se dissipa até o meio-dia, típico de alta pressão.</li>
+<li><b>Rastros de avião</b> que somem rápido, pista de que o ar em altitude está seco.</li>
+</ul>
+<h2>Velhos ditados: verdade ou mito?</h2>
+<div class="table-scroll"><table>
+<tr><th>Ditado</th><th>Veredito</th></tr>
+<tr><td>Céu vermelho à noite, alegria do marinheiro; céu vermelho de manhã, aviso ao marinheiro</td><td>Em parte verdade em latitudes médias, onde o tempo costuma andar de oeste para leste: um horizonte oeste limpo no pôr do sol deixa a luz vermelha passar; céu vermelho a leste de manhã pode significar nuvens chegando do oeste.</td></tr>
+<tr><td>Rabos de égua e escamas de cavala fazem os grandes navios recolher as velas</td><td>Muitas vezes verdade: cirrus e cirrocumulus/altocumulus podem anteceder uma frente.</td></tr>
+<tr><td>Lua com halo, chuva logo</td><td>Às vezes verdade: o halo indica cirrostratus, que muitas vezes vem à frente de uma frente quente.</td></tr>
+<tr><td>Quanto mais altas as nuvens, melhor o tempo</td><td>Mais ou menos verdade: bases altas indicam ar mais seco perto do chão.</td></tr>
+</table></div>
+<h2>Limites de ler o céu</h2>
+<p>As nuvens mostram o tempo que está ao alcance da sua vista, algumas dezenas de quilômetros no máximo. Não dizem nada sobre um sistema de tempestade além do horizonte, quanto vai chover ou exatamente quando. Montanhas, litorais e lagos criam nuvens locais que não seguem as regras clássicas. E nos trópicos, que cobrem boa parte do Brasil, muitas das sequências de latitudes médias não se aplicam. Para tudo o que importa, de uma trilha a um temporal, consulte o serviço meteorológico do seu país e siga os avisos oficiais.</p>
+<h2>Pratique</h2>
+<p>Mantenha um pequeno diário do céu: anote as nuvens da manhã e o que aconteceu depois. O Cloud Identifier pode ajudar: tire uma foto, veja o tipo de nuvem e o tempo que ela sugere, salve no seu histórico e, com o tempo, você vai aprender a ler o céu da sua região.</p>""",
+     faq=[("Dá para prever o tempo olhando as nuvens?", "Dá para ter pistas úteis para as próximas horas, como uma frente se aproximando ou trovoadas se formando, mas as nuvens não substituem uma previsão oficial."),
+          ("Quais nuvens indicam que vai chover?", "Cirrostratus que engrossa seguido de altostratus muitas vezes significa chuva em poucas horas. Cumulus que crescem rápido em torres altas podem trazer pancadas e trovoadas."),
+          ("O ditado do céu vermelho à noite é verdade?", "Em parte, em latitudes médias, onde o tempo costuma andar de oeste para leste. Funciona melhor como pista do que como regra.")],
+     related=["cirrostratus", "rain-clouds", "storm-clouds"]),
+
+dict(key="rain-clouds", kind="k3", lang="pt", path="/pt/guias/nuvens-de-chuva/",
+     title="Nuvens de chuva: quais nuvens trazem chuva e como saber",
+     desc="Quais nuvens trazem chuva? Nimbostratus para chuva contínua, cumulonimbus para temporais, além de garoa e virga. Como ler o céu e saber quando a chuva começa.",
+     h1="Nuvens de chuva",
+     intro="Nem toda nuvem cinza traz chuva, e algumas brancas trazem. Este guia explica quais nuvens produzem chuva, que tipo de chuva esperar de cada uma e como saber quando ela está para começar.",
+     facts=[],
+     body="""<h2>Por que só algumas nuvens chovem</h2>
+<p>As gotículas de nuvem são minúsculas, com cerca de um centésimo de milímetro, e flutuam no ar. Para cair como chuva, precisam crescer cerca de um milhão de vezes em volume. Isso acontece de duas formas principais: gotículas colidindo e se juntando em nuvens espessas e úmidas, ou cristais de gelo crescendo à custa de gotículas super-resfriadas e caindo, derretendo em chuva no caminho. As duas precisam de uma <b>nuvem espessa</b>, com bastante umidade e tempo suficiente. Por isso nuvens finas como cirrus ou cumulus pequenos não chovem, e nuvens profundas chovem.</p>
+<h2>As principais nuvens de chuva</h2>
+<div class="table-scroll"><table>
+<tr><th>Nuvem</th><th>Tipo de chuva</th><th>Duração</th></tr>
+<tr><td>Nimbostratus</td><td>Chuva ou neve contínua e moderada</td><td>Horas</td></tr>
+<tr><td>Cumulonimbus</td><td>Pancadas fortes, granizo, trovão</td><td>De minutos a cerca de uma hora no mesmo lugar</td></tr>
+<tr><td>Cumulus congestus</td><td>Pancadas</td><td>Curta</td></tr>
+<tr><td>Altostratus</td><td>Chuva ou neve fraca, muitas vezes virga</td><td>Variável</td></tr>
+<tr><td>Stratocumulus</td><td>Às vezes chuva fraca ou garoa</td><td>Períodos curtos</td></tr>
+<tr><td>Stratus</td><td>Garoa</td><td>Pode durar muito</td></tr>
+</table></div>
+<h2>Chuva contínua x pancadas</h2>
+<p>A <b>chuva contínua</b> vem de nuvens em camada, principalmente o nimbostratus, que se forma onde o ar sobe devagar sobre uma área extensa, como numa frente quente. O céu fica cinza por igual, e a chuva começa aos poucos e dura.</p>
+<p>As <b>pancadas</b> vêm de nuvens convectivas, cumulus congestus e cumulonimbus, formadas por correntes ascendentes locais fortes. Começam de repente, muitas vezes são fortes e param rápido, com períodos de sol entre elas. Um dia de “sol e pancadas” muitas vezes vem depois de uma frente fria.</p>
+<h2>Sinais de que a chuva vai começar</h2>
+<ol class="checks">
+<li><b>A base da nuvem baixa e escurece</b>, e o sol some por completo.</li>
+<li><b>Cortinas de chuva</b> aparecem ao longe, vindo na sua direção.</li>
+<li><b>O vento muda</b>: uma rajada fresca súbita muitas vezes vem logo antes de uma pancada.</li>
+<li><b>A virga desce</b> até os riscos chegarem ao chão.</li>
+<li><b>Farrapos de nuvem</b> (stratus fractus) aparecem sob a nuvem principal.</li>
+</ol>
+<h2>Por que as nuvens de chuva são escuras</h2>
+<p>Nuvens espessas cheias de gotas grandes espalham e absorvem boa parte da luz do sol antes que ela as atravesse, por isso a base parece cinza-escura vista de baixo. A mesma nuvem vista de cima, ou de lado sob o sol, é branca e brilhante. Uma base escura é uma boa pista de uma nuvem profunda e úmida.</p>
+<h2>Garoa, chuva e virga</h2>
+<ul>
+<li><b>Garoa</b>: gotas muito finas, com menos de cerca de 0,5 mm, geralmente de stratus.</li>
+<li><b>Chuva</b>: gotas maiores, de nimbostratus ou de nuvens convectivas.</li>
+<li><b>Virga</b>: precipitação que evapora antes de chegar ao chão.</li>
+</ul>
+<h2>Segurança com chuva forte</h2>
+<p>Pancadas intensas e tempestades que se movem devagar podem causar enxurradas e alagamentos em minutos. Nunca atravesse água de enchente a pé ou de carro e siga os avisos oficiais do serviço meteorológico do seu país.</p>
+<h2>Confira o seu céu</h2>
+<p>Se estiver se perguntando se as nuvens sobre você vão trazer chuva, tire uma foto no Cloud Identifier. Ele diz o tipo de nuvem e o tempo que ela costuma trazer, e você pode perguntar no chat se ela costuma produzir chuva ou pancadas.</p>""",
+     faq=[("Quais nuvens trazem chuva?", "Principalmente o nimbostratus (chuva contínua) e o cumulonimbus (pancadas fortes e trovoadas). Cumulus congestus, altostratus, stratocumulus e stratus podem dar chuva mais fraca ou garoa."),
+          ("Por que as nuvens de chuva são cinza?", "São espessas e cheias de gotas grandes, que espalham e absorvem a luz do sol, então a base parece escura vista de baixo."),
+          ("Como saber se uma nuvem vai chover?", "Procure uma base escura, baixa e que engrossa, cortinas de chuva ao longe, rajadas frescas súbitas e virga que desce cada vez mais.")],
+     related=["nimbostratus", "cumulonimbus", "virga"]),
+]
+
+PAGES += [
+dict(key="storm-clouds", kind="k3", lang="pt", path="/pt/guias/nuvens-de-tempestade/",
+     title="Nuvens de tempestade: como reconhecer um temporal chegando",
+     desc="Como reconhecer nuvens de tempestade: cumulus em torre, bigornas, nuvem prateleira, nuvem parede e céu esverdeado. O que cada sinal indica e como se proteger.",
+     h1="Nuvens de tempestade",
+     intro="As tempestades nascem de cumulus comuns, muitas vezes em menos de uma hora. Conhecer os sinais de uma tempestade em formação dá tempo para você chegar a um lugar seguro.",
+     facts=[],
+     body="""<h2>Como uma tempestade se forma</h2>
+<p>As tempestades precisam de três ingredientes: <b>umidade</b>, uma <b>atmosfera instável</b> (ar quente e úmido perto do chão com ar mais frio acima) e algo que <b>levante</b> o ar, como o aquecimento do dia, uma frente fria, a brisa marítima ou morros. Uma tempestade típica passa por três fases:</p>
+<ol>
+<li><b>Fase de cumulus</b>: o cumulus cresce até virar um cumulus congestus alto, com topos nítidos de couve-flor.</li>
+<li><b>Fase madura</b>: o topo congela e se espalha numa bigorna; a nuvem agora é um cumulonimbus. Vêm chuva forte, raios, rajadas e às vezes granizo.</li>
+<li><b>Fase de dissipação</b>: as correntes descendentes dominam, a chuva enfraquece e a bigorna vai embora, às vezes com mammatus embaixo.</li>
+</ol>
+<h2>Sinais de alerta no céu</h2>
+<div class="table-scroll"><table>
+<tr><th>O que você vê</th><th>O que significa</th></tr>
+<tr><td>Altocumulus castellanus de manhã</td><td>Ar instável em altitude; tempestades possíveis mais tarde</td></tr>
+<tr><td>Cumulus crescendo rápido em torre, capuzes de pileus</td><td>Correntes ascendentes fortes; uma tempestade pode se formar em breve</td></tr>
+<tr><td>Bigorna se espalhando sobre você</td><td>Há um cumulonimbus por perto, possivelmente de onde vem o vento</td></tr>
+<tr><td>Nuvem prateleira no horizonte</td><td>Frente de rajada: ventos fortes e chuva forte em minutos</td></tr>
+<tr><td>Nuvem parede rebaixada e girando</td><td>Possível supercélula; risco de tornado em algumas regiões</td></tr>
+<tr><td>Tom escuro e esverdeado sob a tempestade</td><td>Visto muitas vezes em tempestades muito profundas, às vezes com granizo</td></tr>
+<tr><td>Mammatus sob uma bigorna</td><td>Uma tempestade forte está ou esteve por perto</td></tr>
+</table></div>
+<h2>Trovões e raios</h2>
+<p>Se você consegue ouvir trovão, está perto o bastante para ser atingido por um raio, que pode cair a bem mais de 10 km da tempestade. Conte os segundos entre o clarão e o trovão e divida por 3 para ter a distância em quilômetros. Um intervalo curto e que diminui significa que a tempestade está perto e se aproximando.</p>
+<h2>O que fazer</h2>
+<ol class="checks">
+<li><b>Entre</b> em um prédio sólido ou num veículo de teto rígido com as janelas fechadas.</li>
+<li><b>Evite</b> campos abertos, topos de morros, água, árvores isoladas, cercas de metal e abrigos pequenos.</li>
+<li><b>Fique dentro</b> até um tempo depois do último trovão; muitos serviços meteorológicos recomendam cerca de 30 minutos.</li>
+<li><b>Nunca dirija</b> por ruas alagadas.</li>
+<li><b>Siga os avisos oficiais</b> do serviço meteorológico do seu país, que usa radar e observações que nenhuma foto substitui.</li>
+</ol>
+<h2>Onde e quando as tempestades se formam</h2>
+<p>As tempestades são mais comuns nas estações quentes e úmidas e, sobre a terra, à tarde e à noitinha, quando o aquecimento do dia chega ao máximo. Sobre o mar, muitas vezes atingem o pico à noite. Montanhas e litorais podem disparar tempestades nos mesmos lugares dia após dia.</p>
+<h2>Tempestades severas</h2>
+<p>Algumas tempestades ficam severas, com granizo grande, ventos destrutivos, enxurradas ou tornados. As supercélulas, tempestades de longa duração com corrente ascendente em rotação, são as mais perigosas. Os avisos de tempo severo são emitidos pelos serviços oficiais; este guia serve para reconhecer nuvens, não para decidir quando é seguro.</p>
+<h2>Observar tempestades com segurança</h2>
+<p>A melhor vista de uma tempestade é de longe, a 30 km ou mais, de onde dá para ver a torre inteira e a bigorna. Fotografe de um abrigo, mantenha uma rota de saída e vá embora antes que a tempestade chegue. Depois de estar em segurança, o Cloud Identifier ajuda a entender o que você fotografou, de uma nuvem prateleira a mammatus, e responde perguntas no chat.</p>""",
+     faq=[("Como saber se uma tempestade está chegando?", "Observe cumulus crescendo rápido em torres altas, uma bigorna se espalhando sobre você, o céu escurecendo, uma nuvem prateleira, rajadas frescas súbitas e trovões. Confira os avisos oficiais."),
+          ("Quais são as nuvens de tempestade?", "O cumulonimbus. As tempestades nascem de cumulus congestus, e características como bigornas, nuvens prateleira, nuvens parede e mammatus vêm com elas."),
+          ("A que distância está uma tempestade?", "Conte os segundos entre o raio e o trovão e divida por 3 para ter a distância em quilômetros. Se conseguir ouvir trovão, procure abrigo.")],
+     related=["cumulonimbus", "shelf-cloud", "mammatus"]),
+
+dict(key="cloud-altitude-levels", kind="k3", lang="pt", path="/pt/guias/altitude-das-nuvens/",
+     title="Altitude das nuvens: nuvens altas, médias e baixas",
+     desc="Qual a altura das nuvens? Os três níveis de nuvens, com faixas de altitude para regiões polares, temperadas e tropicais, e jeitos simples de estimar a altura.",
+     h1="Altitude das nuvens",
+     intro="Os meteorologistas dividem as nuvens em três níveis pela altura da base: altas, médias e baixas. Algumas nuvens, como o cumulonimbus, atravessam os três.",
+     facts=[],
+     body="""<h2>Os três níveis (andares)</h2>
+<p>O Atlas Internacional de Nuvens da OMM divide a baixa atmosfera em três níveis que se sobrepõem, às vezes chamados de andares (étages). Suas alturas dependem da latitude, porque a troposfera é mais profunda sobre os trópicos quentes e mais rasa sobre os polos frios.</p>
+<div class="table-scroll"><table>
+<tr><th>Nível</th><th>Regiões polares</th><th>Regiões temperadas</th><th>Regiões tropicais</th></tr>
+<tr><td>Alto</td><td>3–8 km</td><td>5–13 km</td><td>6–18 km</td></tr>
+<tr><td>Médio</td><td>2–4 km</td><td>2–7 km</td><td>2–8 km</td></tr>
+<tr><td>Baixo</td><td>Superfície–2 km</td><td>Superfície–2 km</td><td>Superfície–2 km</td></tr>
+</table></div>
+<p>As faixas se sobrepõem, e as nuvens reais nem sempre as respeitam. Trate-as como valores típicos, não como limites rígidos.</p>
+<h2>Quais nuvens ficam em cada nível</h2>
+<ul>
+<li><b>Nuvens altas:</b> cirrus, cirrocumulus, cirrostratus. Feitas de gelo, finas e brancas.</li>
+<li><b>Nuvens médias:</b> altocumulus, altostratus e nimbostratus (cuja base geralmente desce até o nível baixo).</li>
+<li><b>Nuvens baixas:</b> stratocumulus, stratus.</li>
+<li><b>Nuvens de desenvolvimento vertical:</b> cumulus e cumulonimbus têm base baixa, mas podem crescer pelos níveis médio e alto. O topo de um cumulonimbus pode chegar a 12 a 18 km.</li>
+</ul>
+<h2>Acima do tempo</h2>
+<p>Alguns tipos de nuvem se formam muito acima da troposfera. As <b>nuvens nacaradas (estratosféricas polares)</b> se formam a cerca de 15 a 30 km nos invernos polares e brilham com cores de madrepérola. As <b>nuvens noctilucentes</b> se formam a cerca de 80 km, na mesosfera, e brilham nas noites de verão.</p>
+<h2>Como estimar a altura de uma nuvem</h2>
+<ol class="checks">
+<li><b>Textura:</b> nuvens fibrosas, sedosas ou com cara de gelo são altas; nuvens de bordas nítidas e irregulares são mais baixas.</li>
+<li><b>Teste do braço esticado:</b> para nuvens em manchas, compare um elemento com seus dedos. Menor que o dedo mindinho geralmente é alta; de um a três dedos é média; maior é baixa.</li>
+<li><b>Pontos de referência:</b> nuvens que escondem topos de morros, torres ou prédios altos são baixas.</li>
+<li><b>Velocidade:</b> nuvens baixas parecem se mover mais rápido que as altas, mesmo com ventos parecidos.</li>
+<li><b>Luz do pôr do sol:</b> nuvens altas continuam iluminadas por mais tempo depois do pôr do sol que as baixas.</li>
+<li><b>Cálculo:</b> para cumulus, a calculadora de base das nuvens estima a base pela temperatura e pelo ponto de orvalho, a cerca de 125 m por °C de diferença.</li>
+</ol>
+<h2>A altura muda com a estação</h2>
+<p>A altura das nuvens também varia ao longo do ano. Em dias quentes de verão, a base dos cumulus muitas vezes fica mais alta que na primavera, porque o ar perto do chão está mais seco em relação à sua temperatura. No inverno, a troposfera inteira é mais rasa e as nuvens altas se formam mais baixo.</p>
+<h2>Por que a altura importa</h2>
+<p>A altura diz do que a nuvem é feita e como se formou. Nuvens altas são de gelo e geralmente não produzem chuva no chão; nuvens baixas e espessas são de água e muitas vezes produzem. Na aviação, a altura da camada de nuvens significativa mais baixa, chamada de teto, é um valor de segurança essencial, medido nos aeroportos por instrumentos chamados tetômetros (ceilômetros).</p>
+<h2>A altura no app</h2>
+<p>Quando você tira uma foto do céu com o Cloud Identifier, a resposta inclui a altitude típica do tipo de nuvem identificado, junto com o tempo que ela sugere e uma descrição. É uma faixa típica para aquele tipo, não uma medição da nuvem da sua foto.</p>""",
+     faq=[("Qual a altura das nuvens?", "Nas regiões temperadas, as nuvens baixas têm base abaixo de cerca de 2 km, as médias de cerca de 2 a 7 km e as altas de cerca de 5 a 13 km. O cumulonimbus pode ir de perto do chão a 12 km ou mais."),
+          ("Quais são as nuvens mais altas?", "Entre as nuvens comuns, cirrus, cirrocumulus e cirrostratus, além do topo do cumulonimbus. Acima delas ficam as nuvens nacaradas, na estratosfera, e as noctilucentes, a cerca de 80 km."),
+          ("Como estimar a altura de uma nuvem?", "Use a textura, o tamanho com o braço esticado, pontos de referência e a iluminação. Para cumulus, multiplique a temperatura menos o ponto de orvalho por cerca de 125 m por °C.")],
+     related=["cloud-types-chart", "how-to-identify-clouds", "noctilucent"]),
+
+dict(key="cloud-photography-tips", kind="k3", lang="pt", path="/pt/guias/dicas-para-fotografar-nuvens/",
+     title="Como fotografar nuvens: dicas para fotos incríveis do céu",
+     desc="Dicas para fotografar nuvens com celular ou câmera: melhor luz, exposição, polarizador, composição, time-lapse, segurança e fotos fáceis de identificar.",
+     h1="Dicas para fotografar nuvens",
+     intro="As nuvens são de graça, estão sempre mudando e dá para vê-las de qualquer lugar. Estas dicas ajudam você a fazer fotos melhores do céu com o celular ou a câmera, e fotos mais fáceis de identificar depois.",
+     facts=[],
+     body="""<h2>A luz é tudo</h2>
+<ul>
+<li>A <b>hora dourada</b>, a hora depois do nascer e antes do pôr do sol, dá cor quente e luz lateral que mostra a forma e a textura das nuvens.</li>
+<li>A <b>hora azul e o crepúsculo</b> são os melhores momentos para nuvens altas brilhando depois do pôr do sol e para nuvens noctilucentes no verão.</li>
+<li>O <b>meio-dia</b> tem luz mais dura, mas é bom para cumulus branquinhos e nítidos contra um azul profundo.</li>
+<li>A <b>luz lateral</b> revela o relevo; a <b>contraluz</b> cria bordas prateadas e raios de sol pelos espaços.</li>
+</ul>
+<h2>Exposição</h2>
+<p>Céus claros enganam as câmeras. Toque nas nuvens na tela do celular para ajustar o foco e a exposição e depois deslize a exposição um pouco para baixo para manter os detalhes nas partes claras. Numa câmera, use a compensação de exposição ou confira o histograma. No pôr do sol, exponha para o céu e deixe a paisagem virar silhueta. Fotografe em RAW se o seu aparelho permitir, para recuperar as altas luzes depois.</p>
+<h2>Polarizadores e filtros</h2>
+<p>Um <b>filtro polarizador circular</b> deixa o céu azul mais profundo e faz as nuvens brancas se destacarem, com efeito máximo a cerca de 90° do sol. Use com cuidado em lentes grande-angulares, porque ele pode deixar o céu irregular. Alguns polarizadores de encaixar no celular funcionam bem.</p>
+<h2>Composição</h2>
+<ol class="checks">
+<li><b>Inclua o horizonte ou um ponto de referência</b> como escala; uma árvore, um prédio ou uma montanha mostram o tamanho e a altura da nuvem.</li>
+<li><b>Use o horizonte baixo</b> para o céu ocupar a maior parte do quadro.</li>
+<li><b>Procure linhas que guiem o olhar</b>: ruas de nuvens, rastros de avião e fileiras de altocumulus.</li>
+<li><b>Abra o ângulo</b> para céus amplos e a estrutura de tempestades; use o <b>zoom</b> para detalhes como pileus ou ondas Kelvin-Helmholtz.</li>
+<li><b>Fotografe direto para cima</b> para desenhos como asperitas ou céus de escamas.</li>
+</ol>
+<h2>Time-lapse</h2>
+<p>As nuvens revelam seu comportamento ao longo do tempo: cumulus crescendo, nuvens lenticulares paradas, nevoeiro escorrendo sobre morros. A maioria dos celulares tem modo time-lapse. Use um tripé ou apoie o celular em algo firme e grave pelo menos 10 a 20 minutos.</p>
+<h2>Fotos fáceis de identificar</h2>
+<p>Se você quer identificar a nuvem depois, alguns hábitos ajudam muito:</p>
+<ul>
+<li>Pegue uma <b>área grande de céu</b>, não só um recorte pequeno.</li>
+<li>Inclua um pouco de <b>horizonte</b> para dar para avaliar o tamanho e a altura.</li>
+<li>Evite colocar o <b>sol direto no quadro</b>, o que causa reflexos e deixa as nuvens escuras.</li>
+<li>Faça uma <b>segunda foto alguns minutos depois</b> para mostrar como a nuvem está mudando.</li>
+<li>Anote o <b>horário e o tempo</b>: chuva, vento, trovão.</li>
+</ul>
+<p>Depois, tire ou envie a foto no Cloud Identifier para ver o tipo de nuvem, o tempo que ela sugere, sua altitude e uma descrição, e salve na sua galeria pessoal para montar sua própria coleção de nuvens.</p>
+<h2>Segurança</h2>
+<p>Nunca olhe direto para o sol, principalmente por uma lente com zoom ou por um visor. Não persiga tempestades sem treinamento; fotografe de um abrigo ou de longe, com rota de fuga. Raios podem cair bem à frente da chuva. Se ouvir trovão, entre.</p>""",
+     faq=[("Qual a melhor hora para fotografar nuvens?", "A hora depois do nascer e antes do pôr do sol, quando o sol baixo ilumina as nuvens de lado e dá cor. O crepúsculo é o melhor momento para nuvens altas e brilhantes."),
+          ("Como fazer as nuvens se destacarem nas fotos?", "Baixe um pouco a exposição, use um filtro polarizador a cerca de 90° do sol e inclua um primeiro plano escuro ou o horizonte para dar contraste."),
+          ("Como fotografar uma nuvem para identificá-la?", "Pegue uma área grande de céu com um pouco de horizonte, deixe o sol fora do quadro e faça uma segunda foto alguns minutos depois.")],
+     related=["how-to-identify-clouds", "noctilucent", "cumulus"]),
+
+dict(key="cloud-classification-history", kind="k3", lang="pt", path="/pt/guias/historia-da-classificacao-das-nuvens/",
+     title="História da classificação das nuvens: de Luke Howard à OMM",
+     desc="Como as nuvens ganharam nome: a classificação em latim de Luke Howard em 1803, o primeiro Atlas Internacional de Nuvens de 1896 e a revisão da OMM de 2017.",
+     h1="A história da classificação das nuvens",
+     intro="As nuvens só ganharam nomes científicos no começo do século 19. O sistema usado hoje nasceu dos nomes em latim de um amador e virou um atlas internacional mantido pela Organização Meteorológica Mundial.",
+     facts=[],
+     body="""<h2>Antes dos nomes</h2>
+<p>As pessoas sempre observaram as nuvens para avaliar o tempo, e muitas culturas tinham suas próprias palavras para elas. Mas durante a maior parte da história, as nuvens eram vistas como mutáveis demais para serem classificadas. Por volta de 1802, o naturalista francês Jean-Baptiste Lamarck propôs um conjunto de nomes de nuvens em francês, mas eles não pegaram.</p>
+<h2>Luke Howard, 1803</h2>
+<p>Em 1802 e 1803, <b>Luke Howard</b>, químico inglês e meteorologista amador, apresentou um ensaio sobre as modificações das nuvens. Sua ideia central era que as nuvens, embora mudem o tempo todo, aparecem em algumas formas básicas que podem receber nomes, assim como plantas e animais no sistema de Lineu. Ele escolheu o <b>latim</b>, a língua internacional da ciência na época, para que os nomes pudessem ser usados em todo lugar.</p>
+<ul>
+<li><b>Cirrus</b>: fibras ou cachos de cabelo</li>
+<li><b>Cumulus</b>: montes</li>
+<li><b>Stratus</b>: camadas</li>
+<li><b>Nimbus</b>: nuvem de chuva</li>
+</ul>
+<p>Ele os combinou para descrever formas intermediárias, como cirrocumulus, cirrostratus e cumulostratus. Seus nomes se popularizaram rapidamente, e o escritor alemão Goethe estava entre os admiradores do seu trabalho.</p>
+<h2>Rumo a um sistema internacional</h2>
+<p>Durante o século 19, as redes de observação meteorológica cresceram, e os meteorologistas precisavam que observadores de países diferentes descrevessem as nuvens do mesmo jeito. O meteorologista sueco <b>Hugo Hildebrandsson</b> e o meteorologista inglês <b>Ralph Abercromby</b> trabalharam numa classificação que acrescentou níveis de altura e novos gêneros, como altocumulus e altostratus. Esse trabalho levou ao primeiro <b>Atlas Internacional de Nuvens</b>, publicado em 1896 para o Comitê Meteorológico Internacional, com fotografias coloridas e ilustrações.</p>
+<h2>O Atlas Internacional de Nuvens da OMM</h2>
+<p>Novas edições vieram no século 20, com destaque para as de 1932, 1956 e 1975 (com um volume II de fotografias em 1987). Depois que a Organização Meteorológica Mundial foi fundada, em 1950, ela passou a ser responsável pelo atlas. O sistema que ela consolidou ainda está em uso:</p>
+<div class="table-scroll"><table>
+<tr><th>Nível</th><th>Exemplos</th></tr>
+<tr><td>Gêneros (10)</td><td>Cirrus, altocumulus, cumulonimbus…</td></tr>
+<tr><td>Espécies</td><td>Lenticularis, castellanus, congestus…</td></tr>
+<tr><td>Variedades</td><td>Undulatus, radiatus, translucidus…</td></tr>
+<tr><td>Características suplementares e nuvens acessórias</td><td>Mamma, virga, arcus, pileus…</td></tr>
+<tr><td>Nuvens mãe</td><td>Nuvem formada a partir de outra, por ex. stratocumulus cumulogenitus</td></tr>
+</table></div>
+<h2>A edição on-line de 2017</h2>
+<p>Em 2017, a OMM lançou um novo Atlas Internacional de Nuvens totalmente on-line. Ele acrescentou vários termos novos, entre eles:</p>
+<ul>
+<li><b>Asperitas</b>, uma característica suplementar proposta a partir de fotos de observadores amadores de nuvens</li>
+<li><b>Fluctus</b>, para as ondas Kelvin-Helmholtz</li>
+<li><b>Murus</b> (nuvem parede) e <b>cauda</b> (nuvem cauda)</li>
+<li><b>Cavum</b>, o buraco de queda ou “nuvem furada”</li>
+<li><b>Volutus</b>, uma espécie de nuvem rolo</li>
+<li><b>Homogenitus</b> e outras “nuvens especiais”, como rastros de avião e nuvens de indústrias, incêndios (flammagenitus) e cachoeiras</li>
+</ul>
+<p>A atualização mostrou como a fotografia, e as muitas pessoas que fotografam o céu, passaram a fazer parte da ciência das nuvens.</p>
+<h2>Como as nuvens são nomeadas hoje</h2>
+<p>Graças às raízes latinas de Howard, o nome de uma nuvem é uma descrição curta: altostratus undulatus é uma lâmina ondulada de nível médio. Aprender algumas raízes ajuda a entender qualquer nome que você ouvir. O Cloud Identifier usa essa classificação padrão, então, quando você tira uma foto do céu, o tipo que ele indica corresponde ao que os meteorologistas usam no mundo todo.</p>""",
+     faq=[("Quem deu nome às nuvens?", "Luke Howard, químico inglês e meteorologista amador, deu às nuvens seus nomes em latim (cirrus, cumulus, stratus, nimbus) em 1802–1803."),
+          ("O que é o Atlas Internacional de Nuvens?", "A obra de referência que define os nomes e a classificação das nuvens. A primeira edição saiu em 1896; hoje é mantido pela Organização Meteorológica Mundial, com uma edição totalmente on-line desde 2017."),
+          ("Quando foram incluídos novos tipos de nuvem pela última vez?", "Na edição de 2017, que acrescentou termos como asperitas, fluctus, murus, cauda, cavum e volutus, e nuvens especiais como homogenitus.")],
+     related=["cloud-types-chart", "asperitas", "how-to-identify-clouds"]),
 ]

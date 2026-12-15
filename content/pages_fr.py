@@ -85,7 +85,7 @@ dict(key="cirrocumulus", kind="k1", lang="fr", path="/fr/types-de-nuages/cirrocu
 
 dict(key="cirrostratus", kind="k1", lang="fr", path="/fr/types-de-nuages/cirrostratus/",
      title="Cirrostratus : halo autour du soleil et ce qu’il signifie",
-     desc="Le cirrostratus est un voile de glace mince et laiteux qui crée des halos autour du soleil et de la lune. Comment le reconnaître et pourquoi il précède la pluie.",
+     desc="Le cirrostratus est un voile de glace mince et laiteux qui crée des halos autour du soleil et de la lune. Le reconnaître et pourquoi il précède la pluie.",
      h1="Les cirrostratus",
      intro="Le cirrostratus est un voile de glace transparent et blanchâtre qui peut couvrir tout le ciel. Son signe le plus connu est un anneau de lumière autour du soleil ou de la lune : le halo de 22°.",
      facts=[("Abréviation", "Cs"), ("Altitude", "Étage supérieur : environ 5–12 km (16 500–40 000 ft)"),
@@ -123,7 +123,7 @@ dict(key="cirrostratus", kind="k1", lang="fr", path="/fr/types-de-nuages/cirrost
 
 dict(key="altocumulus", kind="k1", lang="fr", path="/fr/types-de-nuages/altocumulus/",
      title="Altocumulus : comment les reconnaître et ce qu’ils annoncent",
-     desc="L’altocumulus est un nuage de l’étage moyen fait de petits amas arrondis blancs et gris. Reconnaître l’altocumulus, ses espèces et ce qu’il annonce pour la météo.",
+     desc="L’altocumulus est un nuage de l’étage moyen fait de petits amas arrondis blancs et gris. Le reconnaître, ses espèces et ce qu’il annonce pour la météo.",
      h1="Les altocumulus",
      intro="L’altocumulus est un nuage de l’étage moyen formé de bancs arrondis, de rouleaux ou de rides, blancs avec des ombres grises. C’est l’un des nuages les plus courants et les plus photogéniques, surtout au lever et au coucher du soleil.",
      facts=[("Abréviation", "Ac"), ("Altitude", "Étage moyen : environ 2–7 km (6 500–23 000 ft)"),
@@ -207,7 +207,7 @@ dict(key="altostratus", kind="k1", lang="fr", path="/fr/types-de-nuages/altostra
 PAGES += [
 dict(key="nimbostratus", kind="k1", lang="fr", path="/fr/types-de-nuages/nimbostratus/",
      title="Nimbostratus : le nuage gris de pluie expliqué",
-     desc="Le nimbostratus est le nuage gris sombre et épais des longues pluies ou chutes de neige. Le reconnaître, le distinguer du cumulonimbus et savoir combien il dure.",
+     desc="Le nimbostratus est le nuage gris sombre et épais des longues pluies ou chutes de neige. Le reconnaître, le distinguer du cumulonimbus, sa durée.",
      h1="Les nimbostratus",
      intro="Le nimbostratus est la couche gris sombre et épaisse qui apporte des heures de pluie ou de neige continue. Quand il est au-dessus de vous, tout le ciel paraît terne et le soleil est entièrement caché.",
      facts=[("Abréviation", "Ns"), ("Altitude", "Base généralement basse (sous 2 km environ), sommet souvent vers 3–6 km ou plus"),
@@ -252,7 +252,7 @@ dict(key="nimbostratus", kind="k1", lang="fr", path="/fr/types-de-nuages/nimbost
 
 dict(key="stratocumulus", kind="k1", lang="fr", path="/fr/types-de-nuages/stratocumulus/",
      title="Stratocumulus : identification et signification météo",
-     desc="Le stratocumulus est le nuage le plus répandu sur Terre : masses et rouleaux bas, gris ou blancs, avec des trouées. Le reconnaître et le distinguer de l’altocumulus.",
+     desc="Le stratocumulus, nuage le plus répandu sur Terre : masses et rouleaux bas, gris ou blancs, avec des trouées. Le reconnaître et le distinguer de l’altocumulus.",
      h1="Les stratocumulus",
      intro="Le stratocumulus est une couche basse de masses, de rouleaux ou de bancs gris et blancs, souvent avec du ciel bleu entre eux. C’est le genre de nuage le plus répandu sur Terre, surtout au-dessus des océans.",
      facts=[("Abréviation", "Sc"), ("Altitude", "Étage inférieur : base vers 0,5–2 km (1 500–6 500 ft)"),
@@ -290,7 +290,7 @@ dict(key="stratocumulus", kind="k1", lang="fr", path="/fr/types-de-nuages/strato
 
 dict(key="stratus", kind="k1", lang="fr", path="/fr/types-de-nuages/stratus/",
      title="Stratus : couche grise basse, bruine et brouillard expliqués",
-     desc="Le stratus est une couche nuageuse grise, basse et uniforme qui masque les collines et donne de la bruine. Le reconnaître, son lien avec le brouillard et sa météo.",
+     desc="Le stratus est une couche nuageuse grise, basse et uniforme qui masque les collines et donne de la bruine. Le reconnaître, son lien avec le brouillard.",
      h1="Les stratus",
      intro="Le stratus est une couche de nuage grise, plate et sans relief, tout près du sol : le nuage qui cache les collines et les grands immeubles par un matin maussade. Le brouillard n’est rien d’autre qu’un stratus qui touche le sol.",
      facts=[("Abréviation", "St"), ("Altitude", "Étage inférieur : base du ras du sol à environ 0,5 km (1 500 ft)"),
@@ -375,7 +375,7 @@ dict(key="cumulus", kind="k1", lang="fr", path="/fr/types-de-nuages/cumulus/",
 
 dict(key="cumulonimbus", kind="k1", lang="fr", path="/fr/types-de-nuages/cumulonimbus/",
      title="Cumulonimbus : le nuage d’orage, son enclume et la sécurité",
-     desc="Le cumulonimbus est le nuage d’orage : une tour géante en enclume qui apporte éclairs, fortes pluies, grêle et rafales. Comment le reconnaître et rester en sécurité.",
+     desc="Le cumulonimbus est le nuage d’orage : une tour géante en enclume qui apporte éclairs, fortes pluies, grêle et rafales. Le reconnaître et se protéger.",
      h1="Les cumulonimbus",
      intro="Le cumulonimbus est le roi des nuages : une masse colossale qui peut s’étendre du voisinage du sol jusqu’au sommet de la troposphère. C’est le seul nuage qui produit éclairs et tonnerre, et il peut apporter fortes pluies, grêle et vents destructeurs.",
      facts=[("Abréviation", "Cb"), ("Altitude", "Base basse (souvent 0,5–2 km) ; sommets couramment à 10–15 km ou plus"),
@@ -545,8 +545,8 @@ dict(key="shelf-cloud", kind="k2", lang="fr", path="/fr/nuages-rares/nuage-arcus
      related=["cumulonimbus", "storm-clouds", "mammatus"]),
 
 dict(key="contrails", kind="k2", lang="fr", path="/fr/nuages-rares/trainees-de-condensation/",
-     title="Traînées de condensation : pourquoi les avions laissent des traces",
-     desc="Les traînées de condensation sont des nuages linéaires formés par les avions dans l’air froid et humide. Pourquoi certaines disparaissent et ce qu’elles annoncent.",
+     title="Traînées de condensation : pourquoi les avions laissent une trace",
+     desc="Les traînées de condensation sont des nuages formés par les avions dans l’air froid et humide. Pourquoi certaines disparaissent et ce qu’elles annoncent.",
      h1="Les traînées de condensation",
      intro="Les traînées de condensation, ou traînées d’avion, sont des nuages linéaires qui se forment derrière les avions. Qu’elles disparaissent en quelques secondes ou s’étalent dans le ciel renseigne sur l’humidité de l’air en altitude.",
      facts=[("Nom officiel", "Cirrus homogenitus (nuage d’origine aéronautique)"), ("Altitude", "Niveau de croisière, en général vers 8–12 km (26 000–40 000 ft)"),
@@ -624,4 +624,597 @@ dict(key="fog", kind="k2", lang="fr", path="/fr/nuages-rares/brouillard/",
           ("Pourquoi le brouillard se forme-t-il la nuit ?", "Par nuit claire et calme, le sol perd sa chaleur et refroidit l’air juste au-dessus. Quand l’air atteint son point de rosée, des gouttelettes se condensent et le brouillard se forme."),
           ("Quand le brouillard du matin se lève-t-il ?", "En général en fin de matinée, quand le soleil réchauffe le sol. En hiver, sous une forte inversion, il peut durer toute la journée.")],
      related=["stratus", "stratocumulus", "clouds-and-weather-forecast"]),
+]
+
+PAGES += [
+dict(key="noctilucent", kind="k2", lang="fr", path="/fr/nuages-rares/nuages-noctulescents/",
+     title="Nuages noctulescents : quand et où les observer",
+     desc="Les nuages noctulescents, les plus hauts de la Terre, brillent en bleu les nuits d’été. Ce qu’ils sont, quand et où les voir, comment les photographier.",
+     h1="Les nuages noctulescents",
+     intro="Les nuages noctulescents, ou nuages lumineux nocturnes, sont les nuages les plus hauts de l’atmosphère terrestre, vers 80 km d’altitude. Ils brillent d’un bleu argenté dans le ciel crépusculaire des nuits d’été, longtemps après le coucher du soleil.",
+     facts=[("Aussi appelés", "Nuages mésosphériques polaires"), ("Altitude", "Environ 76–85 km, dans la mésosphère"),
+            ("Composition", "Minuscules cristaux de glace"), ("Aspect", "Voiles, bandes et ondulations bleu électrique ou argentés au crépuscule"),
+            ("Saison", "Environ fin mai à début août (nord) ; fin novembre à février (sud)"), ("Latitude", "Surtout vers 50–70°")],
+     body="""<h2>Ce que sont les nuages noctulescents</h2>
+<p>Tous les nuages des dix genres principaux se forment dans la troposphère, la couche la plus basse de l’atmosphère, sous 12 à 18 km environ. Les nuages noctulescents sont différents : ils se forment dans la <b>mésosphère</b>, vers 80 km au-dessus du sol, aux portes de l’espace. Ils sont faits de cristaux de glace extrêmement petits qui se forment sur des poussières, peut-être en partie des débris de météores, dans la partie la plus froide de l’atmosphère, où la température estivale peut descendre sous −130 °C environ. Vus de l’espace, on les appelle nuages mésosphériques polaires.</p>
+<h2>Pourquoi ils brillent la nuit</h2>
+<p>Les nuages noctulescents sont trop ténus pour être vus en plein jour. Après le coucher du soleil, quand celui-ci se trouve à environ 6 à 16 degrés sous l’horizon, la basse atmosphère est dans l’ombre, mais ces nuages très élevés sont encore éclairés. Ils brillent alors sur le fond plus sombre du crépuscule. C’est pourquoi on les voit dans la partie nord du ciel (hémisphère nord) ou sud (hémisphère sud), dans les heures qui suivent le coucher du soleil ou précèdent son lever.</p>
+<h2>Comment les reconnaître</h2>
+<ol class="checks">
+<li><b>Moment :</b> crépuscule profond, souvent 1 à 2 heures après le coucher ou avant le lever du soleil.</li>
+<li><b>Direction :</b> bas sur l’horizon côté pôle, là où le soleil se trouve sous l’horizon.</li>
+<li><b>Couleur :</b> bleu électrique, argent ou blanc, parfois bordés d’or près de l’horizon.</li>
+<li><b>Structure :</b> fines bandes, motifs en arête de poisson, rides et tourbillons.</li>
+<li><b>Éclairage :</b> ils restent lumineux alors que les nuages plus bas apparaissent en silhouette sombre.</li>
+</ol>
+<h2>Quand et où les observer</h2>
+<p>Dans l’hémisphère nord, la saison va de fin mai à début août environ, avec un pic autour du solstice d’été. Dans l’hémisphère sud, elle va de fin novembre à février environ. Les meilleures latitudes se situent vers 50° à 70° : une grande partie du Canada, le nord des États-Unis, le Royaume-Uni, la Scandinavie, le nord de l’Europe et la Russie, ainsi que l’extrême sud de l’Amérique du Sud. Certaines années, des apparitions ont été signalées à des latitudes plus basses. Plus près des pôles, le ciel d’été est trop clair pour qu’ils ressortent.</p>
+<h2>Influencent-ils la météo ?</h2>
+<p>Non. Les nuages noctulescents se trouvent bien au-dessus de la météo et ne disent rien de la pluie ou des orages. Les scientifiques les étudient parce qu’ils sont sensibles à la température et à la vapeur d’eau de la haute atmosphère. Les observations suggèrent qu’ils sont devenus plus fréquents et plus lumineux depuis leur première description en 1885, ce qui pourrait être lié à des changements dans la haute atmosphère, un domaine de recherche actif.</p>
+<h2>Les sosies</h2>
+<ul>
+<li>Les <b>cirrus au coucher du soleil</b> ne sont éclairés que peu après le coucher et deviennent vite gris ; les nuages noctulescents brillent bien plus tard et sont bleutés.</li>
+<li>Les <b>aurores polaires</b> sont produites par le gaz lui-même, généralement vertes ou rouges, et se déplacent en rideaux ; les nuages noctulescents renvoient la lumière du soleil avec une texture fine et fixe.</li>
+<li>Les <b>panaches de fusées</b> peuvent aussi briller au crépuscule, mais ils sont généralement éphémères et souvent en spirale.</li>
+</ul>
+<h2>Conseils photo</h2>
+<p>Utilisez un trépied et des poses de quelques secondes ; le mode nuit d’un téléphone fonctionne souvent bien. Faites la mise au point à l’infini, incluez un premier plan en silhouette et visez l’horizon côté pôle. Si vous photographiez des nuages et ne savez pas ce que c’est, Cloud Identifier peut vous aider à distinguer des cirrus crépusculaires d’autres nuages et répondre à vos questions dans le chat.</p>""",
+     faq=[("Quand peut-on voir des nuages noctulescents ?", "Dans l’hémisphère nord de fin mai à début août environ, et dans l’hémisphère sud de fin novembre à février environ, au crépuscule profond après le coucher ou avant le lever du soleil."),
+          ("À quelle altitude se trouvent les nuages noctulescents ?", "Vers 76 à 85 km, dans la mésosphère, bien plus haut que n’importe quel nuage ordinaire."),
+          ("Pourquoi les nuages noctulescents sont-ils bleus ?", "Ils sont éclairés par une lumière solaire qui a traversé la haute atmosphère, où l’ozone absorbe une partie du rouge, et les minuscules cristaux de glace diffusent efficacement la lumière.")],
+     related=["cirrus", "cloud-photography-tips", "cloud-altitude-levels"]),
+
+dict(key="kelvin-helmholtz", kind="k2", lang="fr", path="/fr/nuages-rares/kelvin-helmholtz/",
+     title="Nuages de Kelvin-Helmholtz : des vagues déferlantes dans le ciel",
+     desc="Les nuages de Kelvin-Helmholtz ressemblent à des vagues déferlant dans le ciel. Comment le cisaillement du vent les crée, leur rareté, leur sens.",
+     h1="Les nuages de Kelvin-Helmholtz",
+     intro="Les nuages de Kelvin-Helmholtz ressemblent à une rangée de vagues qui déferlent en s’enroulant au sommet d’une couche nuageuse. Éphémères, ils révèlent un fort cisaillement du vent entre deux couches d’air.",
+     facts=[("Nom officiel", "Fluctus (une particularité supplémentaire)"), ("Présents sur", "Cirrus, altocumulus, stratocumulus, stratus, parfois cumulus"),
+            ("Aspect", "Vagues ou crêtes régulièrement espacées qui s’enroulent le long d’un bord de nuage"),
+            ("Durée", "En général quelques minutes seulement"), ("Météo", "Fort cisaillement du vent ; turbulences possibles en altitude")],
+     body="""<h2>Ce que sont les nuages de Kelvin-Helmholtz</h2>
+<p>L’OMM appelle ce motif <b>fluctus</b>, une particularité supplémentaire ajoutée dans l’Atlas international des nuages de 2017. Il doit son nom à Lord Kelvin et Hermann von Helmholtz, qui ont étudié la physique de l’instabilité qui le produit. Il peut apparaître sur plusieurs genres de nuages, le plus souvent cirrus, altocumulus et stratocumulus.</p>
+<h2>Comment ils se forment</h2>
+<p>Quand deux couches d’air superposées se déplacent à des vitesses ou dans des directions différentes, leur limite peut devenir instable. La couche supérieure, plus rapide, entraîne le sommet de la couche inférieure, qui s’enroule en une série de vagues. C’est le même processus qui crée les rides du vent sur l’eau et fait déferler les vagues. Si la couche inférieure est assez humide pour contenir un nuage, les vagues deviennent visibles sous forme de rouleaux de Kelvin-Helmholtz. L’instabilité exige un <b>fort cisaillement vertical du vent</b> et une couche pas trop stable.</p>
+<h2>Comment les reconnaître</h2>
+<ul>
+<li>Une rangée de <b>crêtes régulièrement espacées</b>, qui s’enroulent toutes dans le même sens</li>
+<li>On dirait des vagues déferlantes vues de profil, ou une rangée de crochets</li>
+<li>Généralement au sommet ou sur le bord d’une couche nuageuse</li>
+<li>Elles changent et s’effacent en quelques minutes : il faut être rapide</li>
+</ul>
+<h2>Que signifient-ils ?</h2>
+<p>Les nuages de Kelvin-Helmholtz indiquent un <b>fort cisaillement du vent</b> à ce niveau. Pour les avions, cela peut signifier des turbulences, et le même processus se produit en air clair, où il provoque une turbulence en ciel clair invisible pour les pilotes. Au sol, les nuages eux-mêmes sont inoffensifs et ne constituent pas un signe de prévision fiable. Ils apparaissent souvent par jour de vent, parfois près des fronts ou en relief montagneux.</p>
+<h2>Sont-ils rares ?</h2>
+<p>L’instabilité est fréquente dans l’atmosphère, mais elle n’est visible que si la bonne couche nuageuse se trouve exactement au bon niveau, et les vagues ne durent que quelques minutes. C’est pourquoi des vagues de Kelvin-Helmholtz bien nettes sont considérées comme peu courantes et sont très prisées des observateurs du ciel. Des versions moins parfaites, quelques rides le long d’un bord de nuage, se voient plus souvent quand on les cherche.</p>
+<h2>Où les observer</h2>
+<p>Regardez par jour de vent quand une couche nuageuse se trouve près du niveau où le vent change, par exemple près des fronts, au-dessus des montagnes ou au sommet d’une couche de brume. Ils peuvent apparaître en toute saison et partout dans le monde.</p>
+<h2>Les sosies</h2>
+<ul>
+<li>Les nuages <b>undulatus</b> montrent des ondulations ou des rides parallèles, mais elles ne s’enroulent pas.</li>
+<li>Les <b>nuages lenticulaires</b> sont des lentilles lisses qui restent sur place.</li>
+<li>L’<b>asperitas</b> est une face inférieure chaotique et ondulée d’une couche nuageuse.</li>
+</ul>
+<h2>Conseils photo</h2>
+<p>Gardez votre appareil à portée de main par jour de vent avec des nuages en couches, et déclenchez en rafale ou filmez une courte vidéo dès que des crêtes se forment. L’éclairage latéral d’un soleil bas donne du relief aux vagues. Une photo dans Cloud Identifier vous dit à quel nuage appartiennent les vagues ; vous pouvez demander dans le chat ce que signifie fluctus.</p>""",
+     faq=[("Qu’est-ce qui cause les nuages de Kelvin-Helmholtz ?", "Un fort cisaillement du vent : une couche d’air plus rapide qui glisse sur une couche plus lente enroule le sommet de la couche nuageuse inférieure en vagues."),
+          ("Les nuages de Kelvin-Helmholtz sont-ils dangereux ?", "Pas au sol. Ils signalent un cisaillement du vent et de possibles turbulences pour les avions."),
+          ("Combien de temps durent les vagues de Kelvin-Helmholtz ?", "En général quelques minutes seulement, avant de se disloquer ou de s’aplanir.")],
+     related=["lenticular", "asperitas", "altocumulus"]),
+
+dict(key="virga", kind="k2", lang="fr", path="/fr/nuages-rares/virga/",
+     title="Virga : la pluie qui n’atteint jamais le sol",
+     desc="La virga : pluie ou neige qui tombe d’un nuage et s’évapore avant le sol. À quoi elle ressemble, pourquoi elle se forme, ce qu’elle signifie, ses risques.",
+     h1="La virga",
+     intro="La virga, ce sont des traînées de pluie ou de neige suspendues sous un nuage, qui s’évaporent avant d’atteindre le sol. On dirait des tentacules de méduse gris ou blancs qui pendent de la base du nuage.",
+     facts=[("Nom officiel", "Virga (une particularité supplémentaire)"), ("Présente sous", "Altocumulus, altostratus, cirrocumulus, stratocumulus, cumulus, cumulonimbus, nimbostratus"),
+            ("Aspect", "Traînées ou rideaux pendant sous la base, qui s’estompent avant le sol"),
+            ("Fréquente", "Climats secs, après-midi chauds, en avant des fronts"), ("Météo", "Air sec sous le nuage ; rafales possibles")],
+     body="""<h2>Ce qu’est la virga</h2>
+<p>La virga (du latin « baguette » ou « traînée ») est une <b>particularité supplémentaire</b> dans la classification de l’OMM : des traînées de précipitations pendant sous la base d’un nuage, qui n’atteignent pas la surface. Les précipitations sont bien réelles, mais l’air sous le nuage est si sec que les gouttes ou les flocons s’évaporent ou se subliment en chemin. Quand les précipitations atteignent le sol, on parle alors de praecipitatio.</p>
+<h2>Comment la reconnaître</h2>
+<ol class="checks">
+<li><b>Des traînées</b> qui pendent verticalement ou en biais sous la base d’un nuage.</li>
+<li><b>Des extrémités qui s’effacent :</b> les traînées s’amincissent et disparaissent avant le sol.</li>
+<li><b>Une forme courbe :</b> elles s’incurvent souvent, car le vent change avec l’altitude et les particules ne tombent pas toutes à la même vitesse.</li>
+<li><b>Texture :</b> la virga de pluie paraît grise et lisse ; la virga de neige est souvent plus blanche et plus fibreuse.</li>
+</ol>
+<p>Les traînées qui pendent sous les cirrus ou les cirrocumulus sont de la virga de glace tombant de nuages élevés. Un « trou de virga » (cavum) est une trouée dans une couche nuageuse surfondue où la glace s’est formée puis est tombée, souvent déclenchée par un avion.</p>
+<h2>Pourquoi la virga se produit</h2>
+<p>La virga est fréquente là où l’air entre la base du nuage et le sol est chaud et sec : dans les déserts et les régions semi-arides, les après-midi d’été chauds avec des bases nuageuses élevées, et en avant des fronts chauds, quand les premières précipitations tombent dans un air qui n’a pas encore été humidifié. En s’évaporant, la pluie humidifie l’air en dessous : la virga est donc souvent la première étape d’une pluie qui finit par atteindre le sol.</p>
+<h2>Ce que signifie la virga</h2>
+<p>La virga signifie que l’air sous le nuage est sec. Elle peut aussi annoncer :</p>
+<ul>
+<li><b>Des rafales :</b> l’évaporation refroidit l’air, qui peut alors descendre rapidement. Sous la virga des nuages convectifs, cela peut créer de forts courants descendants et des rafales soudaines, appelés microrafales sèches, un danger bien connu en aviation.</li>
+<li><b>De la pluie bientôt :</b> si la virga descend au fil du temps, la pluie peut commencer à atteindre le sol à mesure que l’air s’humidifie.</li>
+<li><b>Un risque d’incendie :</b> dans les régions sèches, des orages avec virga peuvent produire foudre et rafales avec peu de pluie, ce qui peut déclencher et propager des feux de forêt.</li>
+</ul>
+<p>Si vous voyez de la virga sous des nuages bourgeonnants, surveillez les changements brusques de vent et suivez les vigilances officielles.</p>
+<h2>Quand et où l’observer</h2>
+<p>La virga s’observe partout dans le monde, mais elle est la plus fréquente dans les déserts, sur les hauts plateaux et à l’intérieur des terres sèches, ainsi que les après-midi d’été chauds aux bases nuageuses élevées. Sous les climats plus frais, elle tombe souvent d’altocumulus et d’altostratus en avant d’un front.</p>
+<h2>Les sosies</h2>
+<ul>
+<li>Les <b>rideaux de pluie</b> (praecipitatio) atteignent le sol ; on les voit souvent assombrir le paysage.</li>
+<li>Les <b>mammatus</b> sont des poches arrondies, pas des traînées.</li>
+<li>Les <b>nuages en entonnoir</b> sont des cônes effilés en rotation, pas des rideaux souples. En cas de doute, mettez-vous à l’abri.</li>
+</ul>
+<h2>Conseils photo</h2>
+<p>La virga est la plus visible éclairée de côté ou à contre-jour, surtout au coucher du soleil, quand les traînées s’embrasent d’orange. Un téléobjectif isole les traînées sur le ciel. Cloud Identifier peut vous dire de quel nuage tombe la virga.</p>""",
+     faq=[("Qu’est-ce que la virga ?", "De la pluie ou de la neige qui tombe d’un nuage mais s’évapore avant d’atteindre le sol, visible sous forme de traînées sous le nuage."),
+          ("La virga annonce-t-elle la pluie ?", "Pas forcément. Elle montre un air sec sous le nuage. Si les traînées descendent au fil du temps, la pluie peut commencer à atteindre le sol."),
+          ("La virga est-elle dangereuse ?", "Elle peut l’être. La pluie qui s’évapore refroidit l’air et peut créer de forts courants descendants et des rafales soudaines, surtout sous les nuages convectifs.")],
+     related=["altocumulus", "rain-clouds", "mammatus"]),
+
+dict(key="pileus", kind="k2", lang="fr", path="/fr/nuages-rares/pileus/",
+     title="Pileus : le nuage chapeau au sommet d’un cumulus",
+     desc="Le pileus est un chapeau lisse au-dessus d’un cumulus ou d’un cumulonimbus en croissance. Sa formation, ce qu’il annonce, comment le distinguer.",
+     h1="Le pileus",
+     intro="Le pileus est un petit chapeau ou capuchon lisse qui se forme juste au-dessus du sommet d’un cumulus ou d’un cumulonimbus en croissance rapide. C’est le signe d’un puissant courant ascendant, et il ne dure souvent que quelques minutes.",
+     facts=[("Nom officiel", "Pileus (un nuage annexe)"), ("Présent sur", "Cumulus (surtout congestus) et cumulonimbus"),
+            ("Aspect", "Chapeau ou capuchon lisse et mince au-dessus d’un sommet de nuage"), ("Durée", "Quelques minutes ; le nuage en croissance le perce souvent"),
+            ("Météo", "Forte croissance verticale ; averses ou orages possibles")],
+     body="""<h2>Ce qu’est un pileus</h2>
+<p>Pileus (latin pour « bonnet de feutre ») est un <b>nuage annexe</b> dans la classification de l’OMM : un petit nuage qui se forme en lien avec un nuage « mère » plus grand. Il apparaît comme un chapeau ou un capuchon mince et lisse au-dessus du sommet d’un cumulus ou d’un cumulonimbus, ou accolé à celui-ci ; on parle parfois d’écharpe ou de nuage chapeau.</p>
+<h2>Comment il se forme</h2>
+<p>Un pileus se forme quand une tour de cumulus grandit très vite. Le nuage qui monte pousse aussi vers le haut l’air situé au-dessus. Si cette couche est humide et proche de la saturation, le soulèvement la refroidit assez pour qu’elle se condense en un nuage mince et lisse, drapé sur le dôme en dessous. Souvent, le cumulus continue de monter et <b>perce</b> le pileus, qui ressemble alors à un col ou une jupe autour de la tour. Plusieurs pileus peuvent se superposer.</p>
+<h2>Comment le reconnaître</h2>
+<ul>
+<li>Lisse et soyeux, contrairement à la texture bosselée en chou-fleur du cumulus en dessous</li>
+<li>Mince, souvent blanc ou irisé de couleurs pastel</li>
+<li>Posé directement sur le sommet d’un nuage en croissance ou juste au-dessus</li>
+<li>Change vite : observez-le quelques minutes, il peut être englouti</li>
+</ul>
+<h2>Ce que signifie un pileus</h2>
+<p>Un pileus indique qu’un cumulus grandit <b>vigoureusement</b> et qu’il y a de l’air humide au-dessus. C’est le signe d’une atmosphère instable. Le nuage en dessous est souvent un cumulus congestus en passe de devenir cumulonimbus : averses, tonnerre et éclairs peuvent suivre dans l’heure environ. Si vous êtes dehors et que les nuages continuent de grossir, prévoyez où vous abriter et rentrez dès que vous entendez le tonnerre.</p>
+<h2>Pileus ou lenticulaire</h2>
+<div class="table-scroll"><table>
+<tr><th></th><th>Pileus</th><th>Lenticulaire</th></tr>
+<tr><td>Cause</td><td>Courant ascendant d’un cumulus en croissance</td><td>Vent qui franchit le relief (ondes de relief)</td></tr>
+<tr><td>Position</td><td>Au sommet d’un nuage convectif</td><td>Au-dessus des montagnes ou sous le vent</td></tr>
+<tr><td>Durée de vie</td><td>Quelques minutes</td><td>Peut persister des heures</td></tr>
+</table></div>
+<p>Un nuage chapeau posé sur un sommet montagneux est un autre phénomène, lié au relief et non à un cumulus en croissance. Des chapeaux semblables se forment aussi au-dessus des colonnes d’éruption volcanique et des grands panaches d’incendie (pyrocumulus).</p>
+<h2>Quand et où l’observer</h2>
+<p>Le pileus est le plus fréquent les jours chauds et humides du printemps et de l’été, quand les cumulus grandissent vite. Il est aussi courant sous les tropiques.</p>
+<h2>Autres particularités voisines</h2>
+<p>Le <b>velum</b> est un voile large et mince dans lequel un cumulus pénètre en grandissant ; il dure plus longtemps qu’un pileus. Le <b>pannus</b> désigne des lambeaux déchiquetés sous la base d’un nuage. Avec le pileus, ce sont les nuages annexes de l’Atlas international des nuages.</p>
+<h2>Conseils photo</h2>
+<p>Le pileus est fugace : quand des tours de cumulus grandissent vite un après-midi d’été, surveillez les sommets. Un zoom et un time-lapse ou une rafale saisissent le chapeau qui se forme puis se fait percer. L’irisation est fréquente : photographiez même quand le chapeau est proche du soleil, sans le regarder directement. Cloud Identifier peut confirmer le nuage en dessous, et vous pouvez poser des questions sur le chapeau dans le chat.</p>""",
+     faq=[("Que signifie un nuage pileus ?", "Il signifie que le cumulus en dessous grandit rapidement dans une atmosphère instable. Des averses ou des orages peuvent suivre."),
+          ("Combien de temps dure un pileus ?", "En général quelques minutes seulement, jusqu’à ce que le nuage en croissance le perce ou qu’il s’évapore."),
+          ("Pourquoi les pileus sont-ils souvent colorés ?", "Ils sont minces et faits de petites gouttelettes uniformes qui diffractent la lumière du soleil, produisant des couleurs pastel irisées.")],
+     related=["cumulus", "cumulonimbus", "lenticular"]),
+
+dict(key="asperitas", kind="k2", lang="fr", path="/fr/nuages-rares/asperitas/",
+     title="Asperitas : le nuage ondulé à l’allure orageuse expliqué",
+     desc="L’asperitas a une base ondulée spectaculaire, comme une mer agitée vue d’en dessous. Ce que c’est, son entrée dans l’Atlas et ce qu’il signifie.",
+     h1="Les nuages asperitas",
+     intro="L’asperitas est une particularité nuageuse spectaculaire à la face inférieure ondulée et chaotique, comme une mer agitée vue d’en dessous. Elle a été officiellement reconnue dans l’Atlas international des nuages de l’OMM en 2017.",
+     facts=[("Nom officiel", "Asperitas (une particularité supplémentaire)"), ("Présent sur", "Surtout stratocumulus et altocumulus"),
+            ("Aspect", "Ondulations chaotiques sur la base du nuage"), ("Ajout à l’Atlas", "Édition 2017 de l’Atlas international des nuages"),
+            ("Météo", "Souvent près d’un temps convectif ; en général pas de temps violent en soi")],
+     body="""<h2>Ce qu’est l’asperitas</h2>
+<p>Asperitas (latin pour « rugosité ») est une <b>particularité supplémentaire</b> visible à la base d’une couche nuageuse, surtout de stratocumulus et d’altocumulus. La face inférieure présente des <b>structures ondulées</b> bien marquées, plus chaotiques et moins régulières que les ondulations parallèles de la variété undulatus. Vue d’en dessous, elle peut ressembler à la surface d’une mer agitée vue sous l’eau.</p>
+<h2>Son entrée dans l’Atlas des nuages</h2>
+<p>L’asperitas est un rare exemple de particularité nuageuse proposée par des observateurs amateurs. Des photos partagées par des membres de la Cloud Appreciation Society de nombreux pays ont abouti à une proposition, d’abord publiée sous le nom « undulatus asperatus ». Après examen, l’Organisation météorologique mondiale l’a intégrée comme particularité supplémentaire asperitas dans l’édition 2017 de l’Atlas international des nuages, la première nouvelle classification de nuage depuis des décennies.</p>
+<h2>Comment le reconnaître</h2>
+<ul>
+<li>Une <b>base nuageuse rugueuse et ondulée</b>, avec des creux et des bosses dans différentes directions</li>
+<li>Un fort contraste et des ombres sombres : il paraît souvent orageux</li>
+<li>En général une couche continue, pas des poches arrondies séparées</li>
+<li>Plus visible sous l’éclairage latéral d’un soleil bas</li>
+</ul>
+<h2>Comment il se forme</h2>
+<p>La physique de l’asperitas est encore à l’étude. Les principales hypothèses font intervenir des ondes à la base d’une couche nuageuse, peut-être créées par le cisaillement du vent, par des ondes de gravité ou par de l’air plus frais qui descend du nuage, comme pour les mammatus. On l’observe souvent à proximité d’un temps convectif, par exemple après la dissipation d’orages matinaux.</p>
+<h2>Ce qu’il signifie</h2>
+<p>L’asperitas a l’air menaçant, mais il n’apporte généralement pas de temps violent à lui seul. Sa présence suggère une atmosphère turbulente, peut-être instable, parfois près d’une activité convective. Si d’autres signes d’orage sont présents, comme des nuages bourgeonnants, du tonnerre, des rafales ou un arcus, considérez qu’il s’agit d’un orage et suivez les vigilances officielles. Sinon, profitez du spectacle.</p>
+<h2>Les sosies</h2>
+<div class="table-scroll"><table>
+<tr><th>Particularité</th><th>Différence</th></tr>
+<tr><td>Mammatus</td><td>Poches arrondies séparées qui pendent, pas des ondulations continues</td></tr>
+<tr><td>Undulatus</td><td>Ondulations ou rides régulières et parallèles</td></tr>
+<tr><td>Kelvin-Helmholtz (fluctus)</td><td>Vagues qui s’enroulent et déferlent le long d’un bord de nuage</td></tr>
+</table></div>
+<h2>Asperitas et sécurité</h2>
+<p>Comme l’asperitas apparaît souvent près d’orages qui se dissipent ou se développent, surveillez l’ensemble du ciel. Si la base des nuages s’abaisse, si le tonnerre se fait entendre ou si le vent souffle soudain en rafales, rentrez à l’intérieur. Si l’air est calme et le reste du ciel tranquille, ce n’est généralement qu’une couche nuageuse spectaculaire, mais consultez les prévisions officielles si vous partez longtemps dehors.</p>
+<h2>Où et quand l’observer</h2>
+<p>L’asperitas a été photographié sur tous les continents. Il est peu courant, et comme on le voit souvent au-dessus de terrains plats à grand ciel, les plaines et la campagne dégagée sont de bons endroits pour le chercher, surtout les jours d’été instables.</p>
+<h2>Conseils photo</h2>
+<p>Un grand-angle pointé droit vers le haut montre le mieux la structure. Exposez pour les nuages et pensez au noir et blanc pour accentuer la texture. Si vous saisissez ce qui vous semble être un asperitas, Cloud Identifier peut nommer la couche nuageuse à laquelle il appartient, et vous pouvez poser d’autres questions sur cette particularité dans le chat.</p>""",
+     faq=[("Que signifie un nuage asperitas ?", "Il montre une couche nuageuse turbulente, souvent près d’un temps convectif. À lui seul, il n’apporte généralement pas de temps violent, même s’il a l’air orageux."),
+          ("Quand l’asperitas a-t-il été reconnu ?", "Il a été ajouté à l’Atlas international des nuages de l’OMM comme particularité supplémentaire en 2017, après une proposition portée par des photos d’observateurs amateurs."),
+          ("Quelle différence entre asperitas et mammatus ?", "Les mammatus sont des poches arrondies séparées qui pendent sous un nuage, alors que l’asperitas est une base nuageuse continue, ondulée et chaotique.")],
+     related=["mammatus", "kelvin-helmholtz", "stratocumulus"]),
+]
+
+# ---------------------------------------------------------------- k3 : guides
+PAGES += [
+dict(key="how-to-identify-clouds", kind="k3", lang="fr", path="/fr/guides/reconnaitre-les-nuages/",
+     title="Reconnaître les nuages : une méthode simple, étape par étape",
+     desc="Reconnaître les nuages en quatre étapes : altitude, forme, épaisseur, précipitations. Une méthode simple pour nommer les 10 genres, et les erreurs à éviter.",
+     h1="Comment reconnaître les nuages",
+     intro="Reconnaître les nuages est plus facile qu’il n’y paraît dès que l’on sait quels indices comptent. Cette méthode pas à pas vous aide à nommer n’importe lequel des dix genres principaux en moins d’une minute.",
+     facts=[],
+     body="""<h2>Les quatre questions</h2>
+<p>Chaque nom de nuage de l’Atlas international des nuages de l’OMM décrit deux choses : <b>à quelle altitude</b> se trouve le nuage et <b>quelle forme</b> il a. Ajoutez son épaisseur et la présence éventuelle de précipitations, et vous pouvez identifier presque n’importe quel nuage.</p>
+<ol class="checks">
+<li><b>À quelle altitude est-il ?</b> Étage supérieur (cirro-), moyen (alto-) ou inférieur.</li>
+<li><b>Quelle forme a-t-il ?</b> Des amas (cumulus), des nappes (stratus) ou des filaments (cirrus).</li>
+<li><b>Quelle est son épaisseur ?</b> Le soleil brille-t-il au travers, est-il voilé ou caché ?</li>
+<li><b>Quelque chose tombe-t-il ?</b> Rien, de la bruine, une pluie continue ou de fortes averses.</li>
+</ol>
+<h2>Étape 1 : estimer l’altitude</h2>
+<p>L’altitude est l’indice le plus difficile à juger à l’œil. Aidez-vous de ces repères :</p>
+<ul>
+<li>Les <b>nuages élevés</b> (environ 5–13 km aux latitudes moyennes) sont minces, blancs et faits de glace. Ils paraissent fibreux ou soyeux, jamais gris foncé.</li>
+<li>Les <b>nuages moyens</b> (environ 2–7 km) sont gris ou blancs et semblent plus lointains que le sommet des collines.</li>
+<li>Les <b>nuages bas</b> (sous 2 km environ) paraissent proches, peuvent masquer le sommet des collines ou des grands immeubles et se déplacent souvent vite.</li>
+</ul>
+<p>Le <b>test du bras tendu</b> aide pour les nuages en bancs : tendez le bras et comparez un élément avec vos doigts. Plus petit qu’un petit doigt, c’est généralement du cirrocumulus (élevé) ; environ un à trois doigts, de l’altocumulus (moyen) ; plus gros, du stratocumulus (bas).</p>
+<h2>Étape 2 : observer la forme</h2>
+<div class="table-scroll"><table>
+<tr><th></th><th>Amas</th><th>Nappes</th><th>Filaments/plaques</th></tr>
+<tr><td>Étage supérieur</td><td>Cirrocumulus (grains minuscules)</td><td>Cirrostratus</td><td>Cirrus</td></tr>
+<tr><td>Étage moyen</td><td>Altocumulus</td><td>Altostratus</td><td></td></tr>
+<tr><td>Étage inférieur</td><td>Stratocumulus</td><td>Stratus, nimbostratus</td><td></td></tr>
+<tr><td>Développement vertical</td><td>Cumulus, cumulonimbus</td><td></td><td></td></tr>
+</table></div>
+<h2>Étape 3 : regarder le soleil</h2>
+<ul>
+<li>Soleil net, ombres visibles, parfois un halo : <b>cirrostratus</b>.</li>
+<li>Soleil flou, comme derrière un verre dépoli : <b>altostratus</b>.</li>
+<li>Soleil totalement caché, ciel gris sombre : <b>nimbostratus</b> ou stratus épais.</li>
+</ul>
+<h2>Étape 4 : noter les précipitations</h2>
+<ul>
+<li>Bruine : <b>stratus</b>.</li>
+<li>Pluie ou neige continue pendant des heures : <b>nimbostratus</b>.</li>
+<li>Averses fortes et brèves, grêle, tonnerre : <b>cumulonimbus</b>.</li>
+<li>Traînées qui disparaissent avant le sol : <b>virga</b> d’un nuage moyen ou élevé.</li>
+</ul>
+<h2>Les erreurs fréquentes</h2>
+<ul>
+<li><b>Appeler cumulus tout nuage bourgeonnant.</b> Si les masses sont soudées en couche, c’est probablement du stratocumulus ou de l’altocumulus.</li>
+<li><b>Confondre traînées d’avion et cirrus.</b> Les traînées sont rectilignes et suivent les couloirs aériens.</li>
+<li><b>Ignorer l’évolution.</b> Les nuages changent. Regardez de nouveau 15 minutes plus tard : un cumulus a pu devenir un congestus imposant.</li>
+<li><b>Se fier à un seul indice.</b> Combinez altitude, forme et épaisseur pour une réponse fiable.</li>
+</ul>
+<h2>Apprendre un étage à la fois</h2>
+<p>Pour vous entraîner, commencez par les trois nuages élevés, les plus faciles à reconnaître car minces, blancs et glacés. Ajoutez ensuite les nuages moyens, puis les nuages bas. En quelques semaines à lever régulièrement les yeux, la plupart des ciels deviennent faciles à lire.</p>
+<h2>Utilisez les outils</h2>
+<p>Essayez l’identificateur de nuages pour un quiz rapide en cinq questions, ou prenez une photo avec Cloud Identifier : l’app nomme le type de nuage, explique le temps qu’il annonce, son altitude et ses caractéristiques, et vous pouvez poser d’autres questions dans le chat. S’exercer avec les deux est le moyen le plus rapide d’entraîner votre œil.</p>""",
+     faq=[("Quel est le moyen le plus simple de reconnaître les nuages ?", "Posez-vous quatre questions : à quelle altitude est-il, quelle forme a-t-il (amas, nappe ou filaments), voit-on le soleil au travers, et quelque chose en tombe-t-il ?"),
+          ("Comment savoir à quelle altitude se trouve un nuage ?", "Fiez-vous à la texture et à la taille. Les nuages élevés sont minces, blancs et fibreux. Pour les nuages en bancs, comparez un élément avec vos doigts à bout de bras : plus les éléments sont petits, plus le nuage est généralement haut."),
+          ("Une app peut-elle reconnaître les nuages sur une photo ?", "Oui. Cloud Identifier nomme le type de nuage à partir d’une photo et explique sa météo, son altitude et ses caractéristiques. Associez-la à votre propre observation pour un meilleur résultat.")],
+     related=["cloud-types-chart", "cumulus", "cloud-altitude-levels"]),
+
+dict(key="cloud-types-chart", kind="k3", lang="fr", path="/fr/guides/tableau-des-nuages/",
+     title="Tableau des types de nuages : les 10 genres en un coup d’œil",
+     desc="Un tableau des 10 genres de nuages : altitude, abréviation, aspect, précipitations et temps que chacun annonce, avec les racines latines de leurs noms.",
+     h1="Tableau des types de nuages",
+     intro="Ce tableau met côte à côte les dix genres principaux de nuages : à quelle altitude ils se forment, à quoi ils ressemblent et quel temps ils apportent généralement. Gardez-le comme aide-mémoire quand vous levez les yeux.",
+     facts=[],
+     body="""<h2>Les dix genres de nuages</h2>
+<p>L’Atlas international des nuages de l’Organisation météorologique mondiale classe les nuages en dix genres. Les altitudes ci-dessous sont typiques des latitudes moyennes ; les nuages se forment plus haut sous les tropiques et plus bas près des pôles.</p>
+<div class="table-scroll"><table>
+<tr><th>Nuage</th><th>Abr.</th><th>Étage</th><th>Base typique</th><th>Aspect</th><th>Précipitations</th></tr>
+<tr><td>Cirrus</td><td>Ci</td><td>Supérieur</td><td>5–13 km</td><td>Filaments blancs fibreux, crochets</td><td>Aucune au sol</td></tr>
+<tr><td>Cirrocumulus</td><td>Cc</td><td>Supérieur</td><td>5–12 km</td><td>Minuscules grains ou rides blancs</td><td>Aucune</td></tr>
+<tr><td>Cirrostratus</td><td>Cs</td><td>Supérieur</td><td>5–12 km</td><td>Voile mince et laiteux, halo</td><td>Aucune</td></tr>
+<tr><td>Altocumulus</td><td>Ac</td><td>Moyen</td><td>2–7 km</td><td>Bancs arrondis blanc-gris, rouleaux</td><td>Rares ; virga</td></tr>
+<tr><td>Altostratus</td><td>As</td><td>Moyen</td><td>2–7 km</td><td>Nappe grise, soleil voilé</td><td>Pluie ou neige faible</td></tr>
+<tr><td>Nimbostratus</td><td>Ns</td><td>Moyen/inférieur</td><td>Généralement sous 2 km</td><td>Couche épaisse gris sombre</td><td>Pluie ou neige continue</td></tr>
+<tr><td>Stratocumulus</td><td>Sc</td><td>Inférieur</td><td>0,5–2 km</td><td>Masses ou rouleaux gris-blanc en couche</td><td>Parfois faible bruine ou pluie</td></tr>
+<tr><td>Stratus</td><td>St</td><td>Inférieur</td><td>Sol–0,5 km</td><td>Couche grise plate, masque les collines</td><td>Bruine</td></tr>
+<tr><td>Cumulus</td><td>Cu</td><td>Base basse, croît vers le haut</td><td>0,5–2 km</td><td>Amas bourgeonnants à base plate</td><td>Aucune à averses</td></tr>
+<tr><td>Cumulonimbus</td><td>Cb</td><td>Base basse, très haut</td><td>0,5–2 km</td><td>Tour immense, sommet en enclume</td><td>Fortes averses, grêle, tonnerre</td></tr>
+</table></div>
+<h2>Ce que chaque nuage annonce</h2>
+<div class="table-scroll"><table>
+<tr><th>Nuage</th><th>Indice météo</th></tr>
+<tr><td>Cirrus épars</td><td>Beau pour l’instant ; surveillez s’il s’épaissit</td></tr>
+<tr><td>Cirrostratus avec halo</td><td>Front chaud possible dans la journée qui suit</td></tr>
+<tr><td>Altostratus</td><td>Pluie ou neige souvent dans les heures qui suivent</td></tr>
+<tr><td>Nimbostratus</td><td>Précipitations continues pendant des heures</td></tr>
+<tr><td>Altocumulus castellanus (le matin)</td><td>Orages possibles plus tard</td></tr>
+<tr><td>Petits cumulus</td><td>Beau temps</td></tr>
+<tr><td>Cumulus bourgeonnants</td><td>Averses possibles</td></tr>
+<tr><td>Cumulonimbus</td><td>Orage : mettez-vous à l’abri</td></tr>
+<tr><td>Stratus, stratocumulus</td><td>Gris, surtout sec ou avec bruine</td></tr>
+</table></div>
+<p>Ce sont des tendances générales, pas des prévisions. Le relief local et la saison comptent, et votre service météorologique national a une vue d’ensemble.</p>
+<h2>Le latin derrière les noms</h2>
+<ul>
+<li><b>Cirrus</b> : boucle ou mèche de cheveux (nuage de glace élevé et fibreux)</li>
+<li><b>Cumulus</b> : amas ou tas</li>
+<li><b>Stratus</b> : couche, étalé</li>
+<li><b>Nimbus</b> : nuage de pluie</li>
+<li><b>Alto</b> : de <i>altum</i>, haut ; utilisé pour l’étage moyen</li>
+</ul>
+<p>Combinés, ces mots décrivent le nuage : nimbostratus est une couche de pluie, stratocumulus une couche d’amas, cirrostratus une nappe élevée.</p>
+<h2>Au-delà des dix genres</h2>
+<p>Chaque genre peut être précisé par des <b>espèces</b> (la forme, comme lenticularis ou castellanus), des <b>variétés</b> (la disposition et la transparence, comme undulatus ou translucidus), des <b>particularités supplémentaires</b> et des <b>nuages annexes</b> (comme mamma, virga, arcus et pileus). Les nuages particuliers comme les mammatus, les lenticulaires et les arcus sont décrits de cette façon.</p>
+<h2>Les nuages qui se transforment</h2>
+<p>Les nuages se transforment souvent en d’autres genres, et la classification sait le dire avec un suffixe de « nuage mère ». Par exemple, un stratocumulus né de l’étalement de cumulus s’appelle stratocumulus cumulogenitus, et un cirrus issu de l’enclume d’un cumulonimbus, cirrus cumulonimbogenitus.</p>
+<h2>Utiliser le tableau dehors</h2>
+<p>Commencez par l’étage, puis la forme, puis regardez le soleil. Si deux lignes semblent convenir, comparez les photos de chaque fiche. Ou prenez une photo avec Cloud Identifier, qui répond avec le type de nuage, le temps qu’il annonce, son altitude et une description.</p>""",
+     faq=[("Combien y a-t-il de types de nuages ?", "La classification de l’OMM compte dix genres principaux, subdivisés en espèces, variétés et particularités, ce qui donne de nombreuses combinaisons nommées."),
+          ("Quels nuages apportent la pluie ?", "Surtout le nimbostratus (pluie ou neige continue) et le cumulonimbus (fortes averses et orages). L’altostratus, le stratocumulus, le stratus et le cumulus congestus peuvent donner des précipitations plus faibles."),
+          ("Quels sont les nuages les plus hauts ?", "Le cirrus, le cirrocumulus et le cirrostratus sont les nuages de l’étage supérieur. Le sommet des cumulonimbus peut monter encore plus haut, et les nuages noctulescents se forment bien au-dessus de tous, vers 80 km.")],
+     related=["how-to-identify-clouds", "cloud-altitude-levels", "cirrus"]),
+
+dict(key="clouds-and-weather-forecast", kind="k3", lang="fr", path="/fr/guides/nuages-et-meteo/",
+     title="Lire la météo dans les nuages : ce que le ciel annonce",
+     desc="Lire le temps dans les nuages : séquence du front chaud, signes d’orage, nuages de beau temps, dictons météo et limites de l’observation du ciel.",
+     h1="Lire la météo dans les nuages",
+     intro="Bien avant les satellites météo, on lisait le ciel pour deviner le temps des heures à venir. Les nuages donnent encore aujourd’hui des indices utiles, à condition de les considérer comme des indices et non comme une prévision.",
+     facts=[],
+     body="""<h2>Observez la tendance, pas un seul nuage</h2>
+<p>Un nuage isolé en dit peu. Ce qui compte, c’est <b>l’évolution du ciel</b> sur une heure ou plusieurs heures : les nuages s’épaississent-ils et s’abaissent-ils, ou s’amincissent-ils et remontent-ils ? Les cumulus grandissent-ils ou restent-ils plats ? Regardez le ciel le matin, à midi et l’après-midi, et comparez.</p>
+<h2>La séquence du front chaud</h2>
+<p>Aux latitudes moyennes, beaucoup d’épisodes pluvieux arrivent avec un front chaud, et la séquence nuageuse qui le précède est l’un des signes les plus fiables du ciel :</p>
+<ol>
+<li>Des <b>cirrus</b> envahissent un ciel bleu, souvent 12 à 24 heures avant.</li>
+<li>Ils s’épaississent en <b>cirrostratus</b>, un voile laiteux, souvent avec un halo autour du soleil ou de la lune.</li>
+<li>Le voile s’épaissit en <b>altostratus</b> gris ; le soleil semble derrière un verre dépoli.</li>
+<li>Un <b>nimbostratus</b> bas et sombre arrive, avec une pluie ou une neige continue qui peut durer des heures.</li>
+</ol>
+<p>Pendant cette séquence, le vent tourne souvent dans le sens inverse des aiguilles d’une montre (dans l’hémisphère nord) et la pression baisse. Tous les halos ne mènent pas à la pluie ; parfois le voile s’amincit de nouveau.</p>
+<h2>Les signes d’averses et d’orages</h2>
+<ul>
+<li><b>Altocumulus castellanus ou floccus</b> par une matinée chaude et humide : l’air en altitude est instable, et des orages peuvent éclater l’après-midi.</li>
+<li><b>Des cumulus plus hauts que larges</b> avant midi, avec des sommets durs en chou-fleur : des averses sont possibles.</li>
+<li><b>Des sommets qui deviennent fibreux ou s’étalent en enclume</b> : le nuage est désormais un cumulonimbus. Tonnerre, éclairs, fortes pluies ou grêle peuvent suivre.</li>
+<li><b>Un arcus</b> qui approche : fortes rafales et grosses pluies dans les minutes qui suivent. Rentrez à l’intérieur.</li>
+</ul>
+<h2>Les signes de temps stable</h2>
+<ul>
+<li>De petits <b>cumulus humilis</b> plats qui apparaissent en fin de matinée et se dissolvent le soir.</li>
+<li>Du <b>brouillard</b> ou du stratus matinal dans les vallées, qui se lève vers midi, typique d’un anticyclone.</li>
+<li>Des <b>traînées d’avion</b> qui disparaissent vite, signe que l’air en altitude est sec.</li>
+</ul>
+<h2>Les dictons : vrai ou faux ?</h2>
+<div class="table-scroll"><table>
+<tr><th>Dicton</th><th>Verdict</th></tr>
+<tr><td>Ciel rouge le soir, espoir ; ciel rouge le matin, chagrin</td><td>En partie vrai aux latitudes moyennes, où le temps se déplace généralement d’ouest en est : un horizon ouest dégagé au coucher laisse passer la lumière rouge ; un ciel rouge à l’est le matin peut signifier des nuages arrivant par l’ouest.</td></tr>
+<tr><td>Ciel pommelé et queues de cheval, grands navires ont les voiles basses</td><td>Souvent vrai : cirrus et cirrocumulus/altocumulus peuvent précéder un front.</td></tr>
+<tr><td>Cercle autour de la lune, pluie pour bientôt</td><td>Parfois vrai : un halo signale un cirrostratus, qui arrive souvent avant un front chaud.</td></tr>
+<tr><td>Plus les nuages sont hauts, plus le temps est beau</td><td>À peu près vrai : des bases élevées signifient un air plus sec près du sol.</td></tr>
+</table></div>
+<h2>Les limites de la lecture du ciel</h2>
+<p>Les nuages montrent le temps dans votre champ de vision, quelques dizaines de kilomètres au plus. Ils ne disent rien d’une perturbation au-delà de l’horizon, de la quantité de pluie qui tombera ni du moment exact. Les montagnes, les côtes et les lacs créent des nuages locaux qui ne suivent pas les règles classiques. Et sous les tropiques, beaucoup de séquences des latitudes moyennes ne s’appliquent pas. Pour tout ce qui compte, d’une randonnée à un épisode de temps violent, consultez votre service météorologique national et suivez les vigilances officielles.</p>
+<h2>Entraînez-vous</h2>
+<p>Tenez un petit carnet du ciel : notez les nuages du matin et ce qui s’est passé ensuite. Cloud Identifier peut vous aider : prenez une photo, découvrez le type de nuage et le temps qu’il annonce, enregistrez-la dans votre historique, et vous apprendrez peu à peu à lire votre ciel local.</p>""",
+     faq=[("Peut-on prévoir le temps en regardant les nuages ?", "On peut obtenir des indices utiles pour les heures à venir, comme un front qui approche ou des orages qui se développent, mais les nuages ne remplacent pas une prévision officielle."),
+          ("Quels nuages annoncent la pluie ?", "Un cirrostratus qui s’épaissit puis un altostratus annoncent souvent la pluie dans les heures qui suivent. Des cumulus qui grandissent vite en hautes tours peuvent apporter averses et orages."),
+          ("« Ciel rouge le soir, espoir » : est-ce vrai ?", "En partie, aux latitudes moyennes où le temps se déplace généralement d’ouest en est. C’est un indice plutôt qu’une règle.")],
+     related=["cirrostratus", "rain-clouds", "storm-clouds"]),
+]
+
+PAGES += [
+dict(key="rain-clouds", kind="k3", lang="fr", path="/fr/guides/nuages-de-pluie/",
+     title="Nuages de pluie : quels nuages apportent la pluie ?",
+     desc="Quels nuages donnent de la pluie ? Nimbostratus pour la pluie continue, cumulonimbus pour les averses, plus bruine et virga. Savoir quand la pluie arrive.",
+     h1="Les nuages de pluie",
+     intro="Tous les nuages gris n’apportent pas la pluie, et certains blancs, si. Ce guide explique quels nuages donnent de la pluie, à quel type de pluie s’attendre avec chacun et comment savoir qu’elle va commencer.",
+     facts=[],
+     body="""<h2>Pourquoi seuls certains nuages donnent de la pluie</h2>
+<p>Les gouttelettes nuageuses sont minuscules, environ un centième de millimètre, et flottent dans l’air. Pour tomber en pluie, elles doivent grossir d’environ un million de fois en volume. Cela se produit de deux façons principales : des gouttelettes qui se heurtent et fusionnent dans des nuages épais et humides, ou des cristaux de glace qui grossissent aux dépens des gouttelettes surfondues puis tombent en fondant en pluie. Dans les deux cas, il faut un <b>nuage épais</b>, beaucoup d’humidité et du temps. C’est pourquoi les nuages minces comme les cirrus ou les petits cumulus ne donnent pas de pluie, contrairement aux nuages épais.</p>
+<h2>Les principaux nuages de pluie</h2>
+<div class="table-scroll"><table>
+<tr><th>Nuage</th><th>Type de pluie</th><th>Durée</th></tr>
+<tr><td>Nimbostratus</td><td>Pluie ou neige régulière et modérée</td><td>Des heures</td></tr>
+<tr><td>Cumulonimbus</td><td>Fortes averses, grêle, tonnerre</td><td>De quelques minutes à une heure environ au même endroit</td></tr>
+<tr><td>Cumulus congestus</td><td>Averses</td><td>Brève</td></tr>
+<tr><td>Altostratus</td><td>Pluie ou neige faible, souvent de la virga</td><td>Variable</td></tr>
+<tr><td>Stratocumulus</td><td>Parfois faible pluie ou bruine</td><td>Brefs épisodes</td></tr>
+<tr><td>Stratus</td><td>Bruine</td><td>Peut durer longtemps</td></tr>
+</table></div>
+<h2>Pluie continue ou averses</h2>
+<p>La <b>pluie continue</b> vient des nuages en couche, surtout le nimbostratus, formés là où l’air monte lentement sur une vaste zone, comme le long d’un front chaud. Le ciel est uniformément gris, la pluie commence progressivement et dure.</p>
+<p>Les <b>averses</b> viennent des nuages convectifs, cumulus congestus et cumulonimbus, formés par de forts courants ascendants locaux. Elles commencent brusquement, sont souvent intenses et cessent vite, avec des éclaircies entre elles. Une journée « d’averses et d’éclaircies » suit souvent le passage d’un front froid.</p>
+<h2>Les signes que la pluie va commencer</h2>
+<ol class="checks">
+<li><b>La base des nuages s’abaisse et s’assombrit</b>, et le soleil disparaît complètement.</li>
+<li><b>Des rideaux de pluie</b> sont visibles au loin et se dirigent vers vous.</li>
+<li><b>Le vent change</b> : une rafale fraîche soudaine précède souvent une averse.</li>
+<li><b>La virga descend</b> jusqu’à ce que les traînées touchent le sol.</li>
+<li><b>Des diablotins déchiquetés</b> (stratus fractus) apparaissent sous le nuage principal.</li>
+</ol>
+<h2>Pourquoi les nuages de pluie sont sombres</h2>
+<p>Les nuages épais chargés de grosses gouttelettes diffusent et absorbent une grande partie de la lumière du soleil avant qu’elle ne les traverse : leur base paraît donc gris foncé vue d’en dessous. Le même nuage vu d’en haut, ou de côté au soleil, est d’un blanc éclatant. Une base sombre est un bon indice d’un nuage épais et humide.</p>
+<h2>Bruine, pluie et virga</h2>
+<ul>
+<li><b>Bruine</b> : gouttes très fines, de moins de 0,5 mm environ, généralement issues d’un stratus.</li>
+<li><b>Pluie</b> : gouttes plus grosses, issues d’un nimbostratus ou de nuages convectifs.</li>
+<li><b>Virga</b> : précipitations qui s’évaporent avant d’atteindre le sol.</li>
+</ul>
+<h2>Sécurité en cas de fortes pluies</h2>
+<p>Des averses intenses et des orages lents peuvent provoquer des crues soudaines en quelques minutes. Ne traversez jamais une zone inondée à pied ou en voiture, et suivez les vigilances officielles de votre service météorologique national.</p>
+<h2>Regardez votre ciel</h2>
+<p>Vous vous demandez si les nuages au-dessus de vous vont apporter la pluie ? Prenez une photo dans Cloud Identifier. L’app nomme le type de nuage et le temps qu’il apporte habituellement, et vous pouvez demander dans le chat s’il donne généralement de la pluie ou des averses.</p>""",
+     faq=[("Quels nuages apportent la pluie ?", "Surtout le nimbostratus (pluie continue) et le cumulonimbus (fortes averses et orages). Le cumulus congestus, l’altostratus, le stratocumulus et le stratus peuvent donner une pluie plus faible ou de la bruine."),
+          ("Pourquoi les nuages de pluie sont-ils gris ?", "Ils sont épais et chargés de grosses gouttelettes qui diffusent et absorbent la lumière du soleil : leur base paraît donc sombre vue d’en dessous."),
+          ("Comment savoir si un nuage va donner de la pluie ?", "Repérez une base sombre, basse et qui s’épaissit, des rideaux de pluie au loin, des rafales fraîches soudaines et une virga qui descend de plus en plus bas.")],
+     related=["nimbostratus", "cumulonimbus", "virga"]),
+
+dict(key="storm-clouds", kind="k3", lang="fr", path="/fr/guides/nuages-d-orage/",
+     title="Nuages d’orage : reconnaître un orage qui arrive",
+     desc="Reconnaître les nuages d’orage : cumulus bourgeonnants, enclumes, arcus, nuages-murs, ciel verdâtre. Ce que signifie chaque signe, comment se protéger.",
+     h1="Les nuages d’orage",
+     intro="Les orages naissent de cumulus ordinaires, souvent en moins d’une heure. Connaître les signes d’un orage en formation vous laisse le temps de vous mettre à l’abri.",
+     facts=[],
+     body="""<h2>Comment se développe un orage</h2>
+<p>Un orage a besoin de trois ingrédients : de l’<b>humidité</b>, une <b>atmosphère instable</b> (de l’air chaud et humide près du sol, de l’air plus froid au-dessus) et quelque chose pour <b>soulever</b> l’air, comme le réchauffement diurne, un front froid, une brise de mer ou des collines. Un orage typique passe par trois stades :</p>
+<ol>
+<li><b>Stade cumulus</b> : le cumulus grandit en un haut cumulus congestus aux sommets nets en chou-fleur.</li>
+<li><b>Stade de maturité</b> : le sommet gèle et s’étale en enclume ; le nuage est devenu un cumulonimbus. Fortes pluies, éclairs, rafales et parfois grêle se produisent.</li>
+<li><b>Stade de dissipation</b> : les courants descendants dominent, la pluie faiblit et l’enclume s’éloigne, parfois avec des mammatus en dessous.</li>
+</ol>
+<h2>Les signes d’alerte dans le ciel</h2>
+<div class="table-scroll"><table>
+<tr><th>Ce que vous voyez</th><th>Ce que cela signifie</th></tr>
+<tr><td>Altocumulus castellanus le matin</td><td>Air instable en altitude ; orages possibles plus tard</td></tr>
+<tr><td>Cumulus qui grandissent rapidement, chapeaux de pileus</td><td>Forts courants ascendants ; un orage peut se former bientôt</td></tr>
+<tr><td>Enclume qui s’étale au-dessus de vous</td><td>Un cumulonimbus est proche, peut-être en amont</td></tr>
+<tr><td>Arcus à l’horizon</td><td>Front de rafales : vents forts et fortes pluies dans les minutes qui suivent</td></tr>
+<tr><td>Nuage-mur abaissé et en rotation</td><td>Supercellule possible ; risque de tornade dans certaines régions</td></tr>
+<tr><td>Teinte sombre et verdâtre sous l’orage</td><td>Souvent observée avec des orages très développés, parfois avec de la grêle</td></tr>
+<tr><td>Mammatus sous une enclume</td><td>Un orage puissant est ou était tout proche</td></tr>
+</table></div>
+<h2>Tonnerre et éclairs</h2>
+<p>Si vous entendez le tonnerre, vous êtes assez près pour être frappé par la foudre, qui peut tomber à bien plus de 10 km de l’orage. Comptez les secondes entre l’éclair et le tonnerre et divisez par 3 pour obtenir la distance en kilomètres (par 5 pour des miles). Un écart court et qui diminue signifie que l’orage est proche et se rapproche.</p>
+<h2>Que faire</h2>
+<ol class="checks">
+<li><b>Rentrez</b> dans un bâtiment en dur, ou dans un véhicule à toit rigide, vitres fermées.</li>
+<li><b>Évitez</b> les champs dégagés, les sommets, l’eau, les arbres isolés, les clôtures métalliques et les petits abris.</li>
+<li><b>Restez à l’intérieur</b> un moment après le dernier coup de tonnerre ; de nombreux services météo recommandent environ 30 minutes.</li>
+<li><b>Ne roulez jamais</b> sur une route inondée.</li>
+<li><b>Suivez les vigilances officielles</b> de votre service météorologique national, qui s’appuie sur des radars et des observations qu’aucune photo ne peut remplacer.</li>
+</ol>
+<h2>Où et quand se forment les orages</h2>
+<p>Les orages sont les plus fréquents pendant les saisons chaudes et humides, l’après-midi et le soir au-dessus des terres, quand le réchauffement diurne culmine. Au-dessus de la mer, ils culminent souvent la nuit. Les montagnes et les côtes peuvent déclencher des orages aux mêmes endroits jour après jour.</p>
+<h2>Les orages violents</h2>
+<p>Certains orages deviennent violents, avec de gros grêlons, des vents destructeurs, des crues soudaines ou des tornades. Les supercellules, des orages durables au courant ascendant en rotation, sont les plus dangereuses. Les vigilances météo sont émises par les services officiels ; ce guide sert à reconnaître les nuages, pas à décider quand on est en sécurité.</p>
+<h2>Observer les orages en sécurité</h2>
+<p>Les plus belles vues d’orage se prennent de loin, à 30 km ou plus, d’où l’on voit toute la tour et l’enclume. Photographiez depuis un abri, gardez une issue de repli et partez avant l’arrivée de l’orage. Une fois en sécurité, Cloud Identifier peut vous aider à comprendre ce que vous avez photographié, d’un arcus à des mammatus, et répondre à vos questions dans le chat.</p>""",
+     faq=[("Comment savoir si un orage arrive ?", "Surveillez les cumulus qui grandissent vite en hautes tours, une enclume qui s’étale au-dessus de vous, un ciel qui s’assombrit, un arcus, des rafales fraîches soudaines et le tonnerre. Consultez les vigilances officielles."),
+          ("Quels nuages sont des nuages d’orage ?", "Les cumulonimbus. Les orages naissent de cumulus congestus, et des particularités comme les enclumes, les arcus, les nuages-murs et les mammatus les accompagnent."),
+          ("À quelle distance se trouve un orage ?", "Comptez les secondes entre l’éclair et le tonnerre et divisez par 3 pour obtenir des kilomètres (ou par 5 pour des miles). Si vous entendez le tonnerre, mettez-vous à l’abri.")],
+     related=["cumulonimbus", "shelf-cloud", "mammatus"]),
+
+dict(key="cloud-altitude-levels", kind="k3", lang="fr", path="/fr/guides/altitude-des-nuages/",
+     title="Altitude des nuages : nuages bas, moyens et élevés expliqués",
+     desc="À quelle altitude sont les nuages ? Les trois étages et leurs altitudes en régions polaires, tempérées et tropicales, et comment estimer la hauteur.",
+     h1="L’altitude des nuages",
+     intro="Les météorologues répartissent les nuages en trois étages selon la hauteur de leur base : supérieur, moyen et inférieur. Certains nuages, comme le cumulonimbus, traversent les trois.",
+     facts=[],
+     body="""<h2>Les trois étages</h2>
+<p>L’Atlas international des nuages de l’OMM divise la basse atmosphère en trois étages qui se chevauchent. Leur altitude dépend de la latitude, car la troposphère est plus épaisse au-dessus des tropiques chauds et plus mince au-dessus des pôles froids.</p>
+<div class="table-scroll"><table>
+<tr><th>Étage</th><th>Régions polaires</th><th>Régions tempérées</th><th>Régions tropicales</th></tr>
+<tr><td>Supérieur</td><td>3–8 km</td><td>5–13 km</td><td>6–18 km</td></tr>
+<tr><td>Moyen</td><td>2–4 km</td><td>2–7 km</td><td>2–8 km</td></tr>
+<tr><td>Inférieur</td><td>Sol–2 km</td><td>Sol–2 km</td><td>Sol–2 km</td></tr>
+</table></div>
+<p>Les fourchettes se chevauchent, et les vrais nuages ne les respectent pas toujours. Voyez-y des valeurs typiques, pas des limites strictes.</p>
+<h2>Quels nuages à quel étage</h2>
+<ul>
+<li><b>Nuages élevés :</b> cirrus, cirrocumulus, cirrostratus. Faits de glace, minces et blancs.</li>
+<li><b>Nuages moyens :</b> altocumulus, altostratus et nimbostratus (dont la base descend généralement dans l’étage inférieur).</li>
+<li><b>Nuages bas :</b> stratocumulus, stratus.</li>
+<li><b>Nuages à développement vertical :</b> le cumulus et le cumulonimbus ont une base basse mais peuvent grandir à travers les étages moyen et supérieur. Le sommet d’un cumulonimbus peut atteindre 12 à 18 km.</li>
+</ul>
+<h2>Au-dessus de la météo</h2>
+<p>Quelques types de nuages se forment bien au-dessus de la troposphère. Les <b>nuages nacrés (nuages stratosphériques polaires)</b> se forment vers 15 à 30 km d’altitude pendant les hivers polaires et brillent de couleurs de nacre. Les <b>nuages noctulescents</b> se forment vers 80 km dans la mésosphère et brillent les nuits d’été.</p>
+<h2>Comment estimer la hauteur d’un nuage</h2>
+<ol class="checks">
+<li><b>Texture :</b> les nuages fibreux, soyeux ou d’aspect glacé sont élevés ; ceux aux bords nets et bosselés sont plus bas.</li>
+<li><b>Test du bras tendu :</b> pour les nuages en bancs, comparez un élément avec vos doigts. Plus petit qu’un petit doigt, il est généralement élevé ; un à trois doigts, moyen ; plus gros, bas.</li>
+<li><b>Repères :</b> les nuages qui masquent le sommet des collines, des tours ou des grands immeubles sont bas.</li>
+<li><b>Vitesse :</b> les nuages bas semblent se déplacer plus vite que les nuages élevés, même à vent comparable.</li>
+<li><b>Lumière du couchant :</b> les nuages élevés restent éclairés plus longtemps après le coucher du soleil que les nuages bas.</li>
+<li><b>Calcul :</b> pour les cumulus, le calcul de la base des nuages estime la base à partir de la température et du point de rosée, à raison d’environ 125 m par °C d’écart.</li>
+</ol>
+<h2>La hauteur varie avec la saison</h2>
+<p>L’altitude des nuages varie aussi au fil de l’année. Les jours d’été chauds, la base des cumulus est souvent plus haute qu’au printemps, car l’air près du sol est plus sec par rapport à sa température. En hiver, toute la troposphère est moins épaisse et les nuages élevés se forment plus bas.</p>
+<h2>Pourquoi l’altitude compte</h2>
+<p>L’altitude indique de quoi est fait un nuage et comment il s’est formé. Les nuages élevés sont de glace et ne donnent généralement pas de pluie au sol ; les nuages bas et épais sont d’eau et en donnent souvent. En aviation, la hauteur de la plus basse couche nuageuse significative, appelée plafond, est une valeur clé pour la sécurité, mesurée dans les aéroports par des instruments appelés télémètres de nuages (céilomètres).</p>
+<h2>L’altitude dans l’app</h2>
+<p>Quand vous photographiez le ciel avec Cloud Identifier, la réponse indique l’altitude typique du type de nuage identifié, avec le temps qu’il annonce et une description. Il s’agit d’une fourchette typique pour ce type, pas d’une mesure du nuage de votre photo.</p>""",
+     faq=[("À quelle altitude sont les nuages ?", "En régions tempérées, les nuages bas ont leur base sous 2 km environ, les nuages moyens vers 2 à 7 km et les nuages élevés vers 5 à 13 km. Le cumulonimbus peut s’étendre du voisinage du sol jusqu’à 12 km ou plus."),
+          ("Quels sont les nuages les plus hauts ?", "Parmi les nuages ordinaires, le cirrus, le cirrocumulus et le cirrostratus, ainsi que le sommet des cumulonimbus. Au-dessus se trouvent les nuages nacrés dans la stratosphère et les nuages noctulescents vers 80 km."),
+          ("Comment estimer la hauteur d’un nuage ?", "Servez-vous de la texture, de la taille à bout de bras, des repères et de l’éclairage. Pour les cumulus, multipliez l’écart entre température et point de rosée par environ 125 m par °C.")],
+     related=["cloud-types-chart", "how-to-identify-clouds", "noctilucent"]),
+
+dict(key="cloud-photography-tips", kind="k3", lang="fr", path="/fr/guides/photographier-les-nuages/",
+     title="Photographier les nuages : conseils pour de belles photos du ciel",
+     desc="Photographier les nuages au téléphone ou à l’appareil : lumière, exposition, polarisant, composition, time-lapse, sécurité et photos faciles à identifier.",
+     h1="Photographier les nuages",
+     intro="Les nuages sont gratuits, toujours changeants et visibles de partout. Ces conseils vous aident à réussir de plus belles photos du ciel au téléphone ou à l’appareil, et des photos plus faciles à identifier ensuite.",
+     facts=[],
+     body="""<h2>La lumière fait tout</h2>
+<ul>
+<li>L’<b>heure dorée</b>, l’heure qui suit le lever et celle qui précède le coucher du soleil, offre des couleurs chaudes et une lumière latérale qui révèle la forme et la texture des nuages.</li>
+<li>L’<b>heure bleue et le crépuscule</b> sont idéaux pour les nuages élevés qui brillent après le coucher du soleil, et pour les nuages noctulescents en été.</li>
+<li>Le <b>milieu de journée</b> est plus dur, mais parfait pour des cumulus d’un blanc net sur un bleu profond.</li>
+<li>La <b>lumière latérale</b> révèle le relief ; le <b>contre-jour</b> crée des liserés argentés et des rayons à travers les trouées.</li>
+</ul>
+<h2>L’exposition</h2>
+<p>Les ciels lumineux trompent les appareils. Touchez les nuages sur l’écran du téléphone pour régler la mise au point et l’exposition, puis baissez légèrement l’exposition pour garder du détail dans les zones claires. Sur un appareil photo, utilisez la correction d’exposition ou vérifiez l’histogramme. Au coucher du soleil, exposez pour le ciel et laissez le paysage en silhouette. Photographiez en RAW si votre appareil le permet, pour récupérer les hautes lumières ensuite.</p>
+<h2>Polarisants et filtres</h2>
+<p>Un <b>filtre polarisant circulaire</b> fonce le bleu du ciel et fait ressortir les nuages blancs, avec un effet maximal à environ 90° du soleil. Utilisez-le avec prudence sur les grands-angles, car il peut rendre le ciel inégal. Certains polarisants à clipser pour téléphone fonctionnent bien.</p>
+<h2>La composition</h2>
+<ol class="checks">
+<li><b>Incluez l’horizon ou un repère</b> pour l’échelle : un arbre, un bâtiment ou une montagne montre la taille et la hauteur du nuage.</li>
+<li><b>Placez l’horizon bas</b> pour que le ciel occupe l’essentiel du cadre.</li>
+<li><b>Cherchez des lignes directrices</b> : rues de nuages, traînées d’avion et rangées d’altocumulus guident le regard.</li>
+<li><b>Passez au grand-angle</b> pour les grands ciels et la structure des orages ; utilisez le <b>zoom</b> pour des détails comme un pileus ou des vagues de Kelvin-Helmholtz.</li>
+<li><b>Visez droit vers le haut</b> pour des motifs comme l’asperitas ou les ciels pommelés.</li>
+</ol>
+<h2>Le time-lapse</h2>
+<p>Les nuages révèlent leur comportement dans la durée : cumulus qui grandissent, lenticulaires immobiles, brouillard qui coule sur les collines. La plupart des téléphones ont un mode time-lapse. Utilisez un trépied ou calez le téléphone sur un support stable, et enregistrez au moins 10 à 20 minutes.</p>
+<h2>Des photos faciles à identifier</h2>
+<p>Si vous voulez identifier le nuage plus tard, quelques habitudes aident beaucoup :</p>
+<ul>
+<li>Cadrez une <b>grande portion de ciel</b>, pas un minuscule recadrage.</li>
+<li>Incluez un peu d’<b>horizon</b> pour pouvoir juger de la taille et de la hauteur.</li>
+<li>Évitez d’avoir le <b>soleil directement dans le cadre</b>, ce qui crée des reflets et assombrit les nuages.</li>
+<li>Prenez une <b>deuxième photo quelques minutes plus tard</b> pour montrer l’évolution du nuage.</li>
+<li>Notez l’<b>heure et le temps</b> : pluie, vent, tonnerre.</li>
+</ul>
+<p>Prenez ou importez ensuite la photo dans Cloud Identifier pour découvrir le type de nuage, le temps qu’il annonce, son altitude et une description, puis enregistrez-la dans votre galerie personnelle pour constituer votre propre collection de nuages.</p>
+<h2>Sécurité</h2>
+<p>Ne regardez jamais le soleil en face, surtout à travers un zoom ou un viseur. Ne chassez pas les orages sans formation ; photographiez depuis un abri ou de loin, avec une issue de repli. La foudre peut frapper bien avant la pluie. Si vous entendez le tonnerre, rentrez.</p>""",
+     faq=[("Quel est le meilleur moment pour photographier les nuages ?", "L’heure qui suit le lever et celle qui précède le coucher du soleil, quand le soleil bas éclaire les nuages de côté et ajoute de la couleur. Le crépuscule est idéal pour les nuages élevés lumineux."),
+          ("Comment faire ressortir les nuages sur une photo ?", "Baissez légèrement l’exposition, utilisez un filtre polarisant à environ 90° du soleil, et incluez un premier plan sombre ou l’horizon pour le contraste."),
+          ("Comment photographier un nuage pour l’identifier ?", "Cadrez une large portion de ciel avec un peu d’horizon, gardez le soleil hors du cadre et prenez une deuxième photo quelques minutes plus tard.")],
+     related=["how-to-identify-clouds", "noctilucent", "cumulus"]),
+
+dict(key="cloud-classification-history", kind="k3", lang="fr", path="/fr/guides/histoire-classification-nuages/",
+     title="Histoire de la classification des nuages : de Howard à l’OMM",
+     desc="Comment les nuages ont reçu leurs noms : la classification latine de Luke Howard (1803), le premier Atlas international des nuages (1896) et l’OMM en 2017.",
+     h1="L’histoire de la classification des nuages",
+     intro="Les nuages n’ont reçu de noms scientifiques qu’au début du XIXe siècle. Le système utilisé aujourd’hui est parti des noms latins d’un amateur pour devenir un atlas international tenu par l’Organisation météorologique mondiale.",
+     facts=[],
+     body="""<h2>Avant les noms</h2>
+<p>On a toujours observé les nuages pour juger du temps, et de nombreuses cultures avaient leurs propres mots pour les désigner. Mais pendant l’essentiel de l’histoire, les nuages ont été jugés trop changeants pour être classés. Vers 1802, le naturaliste français Jean-Baptiste Lamarck proposa une série de noms de nuages en français, qui ne s’imposèrent pas.</p>
+<h2>Luke Howard, 1803</h2>
+<p>En 1802 et 1803, <b>Luke Howard</b>, chimiste anglais et météorologue amateur, présenta un essai sur les modifications des nuages. Son idée clé : bien qu’ils changent sans cesse, les nuages prennent quelques formes de base que l’on peut nommer, comme les plantes et les animaux dans le système de Linné. Il choisit le <b>latin</b>, langue internationale de la science à l’époque, pour que les noms puissent être utilisés partout.</p>
+<ul>
+<li><b>Cirrus</b> : fibres ou boucles de cheveux</li>
+<li><b>Cumulus</b> : amas</li>
+<li><b>Stratus</b> : couches</li>
+<li><b>Nimbus</b> : nuage de pluie</li>
+</ul>
+<p>Il les combina pour décrire des formes de transition, comme cirrocumulus, cirrostratus et cumulostratus. Ses noms devinrent vite populaires, et l’écrivain allemand Goethe compta parmi les admirateurs de son travail.</p>
+<h2>Vers un système international</h2>
+<p>Au XIXe siècle, les réseaux d’observation météorologique se développèrent, et les météorologues avaient besoin que les observateurs de différents pays décrivent les nuages de la même façon. Le météorologue suédois <b>Hugo Hildebrandsson</b> et le météorologue anglais <b>Ralph Abercromby</b> travaillèrent à une classification qui ajoutait des étages d’altitude et de nouveaux genres comme l’altocumulus et l’altostratus. Leurs travaux menèrent au premier <b>Atlas international des nuages</b>, publié en 1896 pour le Comité météorologique international, avec des photographies en couleurs et des illustrations.</p>
+<h2>L’Atlas international des nuages de l’OMM</h2>
+<p>De nouvelles éditions suivirent au XXe siècle, notamment en 1932, 1956 et 1975 (avec un volume II de photographies en 1987). Fondée en 1950, l’Organisation météorologique mondiale en prit la responsabilité. Le système qu’elle a codifié est toujours en usage :</p>
+<div class="table-scroll"><table>
+<tr><th>Niveau</th><th>Exemples</th></tr>
+<tr><td>Genres (10)</td><td>Cirrus, altocumulus, cumulonimbus…</td></tr>
+<tr><td>Espèces</td><td>Lenticularis, castellanus, congestus…</td></tr>
+<tr><td>Variétés</td><td>Undulatus, radiatus, translucidus…</td></tr>
+<tr><td>Particularités supplémentaires et nuages annexes</td><td>Mamma, virga, arcus, pileus…</td></tr>
+<tr><td>Nuages mères</td><td>Nuage né d’un autre, par ex. stratocumulus cumulogenitus</td></tr>
+</table></div>
+<h2>L’édition en ligne de 2017</h2>
+<p>En 2017, l’OMM a publié un nouvel Atlas international des nuages entièrement en ligne. Il a ajouté plusieurs termes nouveaux, dont :</p>
+<ul>
+<li><b>Asperitas</b>, une particularité supplémentaire proposée à partir de photos d’observateurs amateurs</li>
+<li><b>Fluctus</b>, pour les vagues de Kelvin-Helmholtz</li>
+<li><b>Murus</b> (nuage-mur) et <b>cauda</b> (nuage en queue)</li>
+<li><b>Cavum</b>, le trou de virga ou nuage à trou</li>
+<li><b>Volutus</b>, une espèce de nuage en rouleau</li>
+<li><b>Homogenitus</b> et d’autres « nuages spéciaux », comme les traînées de condensation et les nuages issus de l’industrie, des incendies (flammagenitus) et des cascades</li>
+</ul>
+<p>Cette mise à jour a montré combien la photographie, et tous ceux qui photographient le ciel, font désormais partie de la science des nuages.</p>
+<h2>Nommer les nuages aujourd’hui</h2>
+<p>Grâce aux racines latines de Howard, un nom de nuage est une courte description : altostratus undulatus est une nappe ondulée de l’étage moyen. Connaître quelques racines aide à comprendre n’importe quel nom. Cloud Identifier utilise cette classification standard : quand vous photographiez le ciel, le type indiqué correspond à celui qu’utilisent les météorologues du monde entier.</p>""",
+     faq=[("Qui a donné leurs noms aux nuages ?", "Luke Howard, chimiste anglais et météorologue amateur, a donné aux nuages leurs noms latins (cirrus, cumulus, stratus, nimbus) en 1802–1803."),
+          ("Qu’est-ce que l’Atlas international des nuages ?", "L’ouvrage de référence qui définit les noms et la classification des nuages. La première édition date de 1896 ; il est aujourd’hui tenu par l’Organisation météorologique mondiale, avec une édition entièrement en ligne depuis 2017."),
+          ("Quand de nouveaux types de nuages ont-ils été ajoutés ?", "Dans l’édition 2017, qui a ajouté des termes comme asperitas, fluctus, murus, cauda, cavum et volutus, ainsi que des nuages spéciaux comme les homogenitus.")],
+     related=["cloud-types-chart", "asperitas", "how-to-identify-clouds"]),
 ]
